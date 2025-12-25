@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações - Storm Consultas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-bolt"></i>
+            <h2>Storm</h2>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <a href="/dashboard" class="nav-item">
+                <i class="fas fa-search"></i>
+                <span>Consultas</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-history"></i>
+                <span>Histórico</span>
+            </a>
+            <a href="/config" class="nav-item active">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <span>{{ username }}</span>
+            </div>
+            <button onclick="logout()" class="btn-logout">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </aside>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <button class="btn-menu-toggle" onclick="toggleSidebar()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1>Configurações</h1>
+            <div class="top-bar-actions">
+                <button id="themeToggle" class="btn-theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+        
+        <div class="content-wrapper">
+            <div class="config-container">
+                <div class="config-card">
+                    <div class="card-header">
+                        <i class="fas fa-check-circle" style="color: var(--color-success);"></i>
+                        <h2>API Pré-Configurada</h2>
+                    </div>
+                    
+                    <div style="padding: 20px; background: var(--bg-secondary); border-radius: 8px; margin-bottom: 20px;">
+                        <p style="display: flex; align-items: center; gap: 12px; margin-bottom: 16px;">
+                            <i class="fas fa-info-circle" style="color: var(--color-primary); font-size: 1.5rem;"></i>
+                            <span><strong>A API já está configurada e pronta para uso!</strong></span>
+                        </p>
+                        <p style="color: var(--text-secondary); line-height: 1.6;">
+                            Não é necessário configurar manualmente. O sistema já possui as credenciais integradas 
+                            e você pode começar a fazer consultas imediatamente.
+                        </p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-link"></i>
+                            URL da API
+                        </label>
+                        <input 
+                            type="text" 
+                            value="https://owndata.zip/OwnData/api.php"
+                            readonly
+                            style="background: var(--bg-secondary); cursor: not-allowed; color: var(--text-secondary);"
+                        >
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-bolt"></i>
+                            Status
+                        </label>
+                        <div style="display: flex; align-items: center; gap: 12px; padding: 16px; background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 8px;">
+                            <i class="fas fa-check-circle" style="color: var(--color-success); font-size: 1.5rem;"></i>
+                            <div>
+                                <strong style="color: var(--color-success); font-size: 1.1rem;">✅ Configurado e Ativo</strong>
+                                <p style="color: var(--text-secondary); font-size: 0.875rem; margin: 4px 0 0 0;">Sistema pronto para consultas de CPF, CNPJ e Telefone</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <i class="fas fa-database"></i>
+                            Módulos Disponíveis
+                        </label>
+                        <div style="display: grid; gap: 12px;">
+                            <div style="padding: 12px; background: var(--bg-secondary); border-radius: 6px; display: flex; align-items: center; gap: 12px;">
+                                <i class="fas fa-user" style="color: var(--color-primary);"></i>
+                                <span><strong>CPF</strong> - Pessoa Física (14 categorias de dados)</span>
+                            </div>
+                            <div style="padding: 12px; background: var(--bg-secondary); border-radius: 6px; display: flex; align-items: center; gap: 12px;">
+                                <i class="fas fa-building" style="color: var(--color-primary);"></i>
+                                <span><strong>CNPJ</strong> - Pessoa Jurídica (7 categorias de dados)</span>
+                            </div>
+                            <div style="padding: 12px; background: var(--bg-secondary); border-radius: 6px; display: flex; align-items: center; gap: 12px;">
+                                <i class="fas fa-phone" style="color: var(--color-primary);"></i>
+                                <span><strong>Telefone</strong> - Consulta telefônica (7 categorias de dados)</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <a href="/dashboard" class="btn btn-primary btn-block btn-large">
+                            <i class="fas fa-arrow-left"></i>
+                            Voltar ao Dashboard
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <div class="card-header">
+                        <i class="fas fa-info-circle"></i>
+                        <h3>Informações do Sistema</h3>
+                    </div>
+                    <div class="info-content">
+                        <p><strong>Status:</strong> <span class="badge badge-success">Operacional</span></p>
+                        <p><strong>Versão:</strong> 1.0.0-web</p>
+                        <p><strong>Servidor:</strong> Flask + Python</p>
+                        <p><strong>API:</strong> OwnData API</p>
+                        <p><strong>Total de Cards:</strong> 28 categorias</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+    
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

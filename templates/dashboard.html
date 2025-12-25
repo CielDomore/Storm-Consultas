@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Storm Consultas</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-bolt"></i>
+            <h2>Storm</h2>
+        </div>
+        
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item active" data-page="consulta">
+                <i class="fas fa-search"></i>
+                <span>Consultas</span>
+            </a>
+            <a href="#" class="nav-item" data-page="historico">
+                <i class="fas fa-history"></i>
+                <span>Histórico</span>
+                <span class="nav-count">0</span>
+            </a>
+            <a href="/config" class="nav-item">
+                <i class="fas fa-cog"></i>
+                <span>Configurações</span>
+            </a>
+        </nav>
+        
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <i class="fas fa-user-circle"></i>
+                <span>{{ username }}</span>
+            </div>
+            <button onclick="logout()" class="btn-logout">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+        </div>
+    </aside>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="top-bar">
+            <button class="btn-menu-toggle" onclick="toggleSidebar()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1>Consultas</h1>
+            <div class="top-bar-actions">
+                <button id="themeToggle" class="btn-theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+        
+        <!-- Content -->
+        <div class="content-wrapper">
+            <div class="page-section active" id="consultaPage" data-page="consulta">
+                <!-- Search Section -->
+                <section class="search-section">
+                    <div class="search-card">
+                        <div class="search-header">
+                            <h2>Nova Consulta</h2>
+                            <p class="text-muted">Selecione o tipo e insira os dados para consultar</p>
+                        </div>
+                        
+                        <form id="searchForm" class="search-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="queryType">
+                                        <i class="fas fa-list"></i>
+                                        Tipo de Consulta
+                                    </label>
+                                    <select id="queryType" name="queryType" required>
+                                        <option value="cpf">👤 CPF - Pessoa Física</option>
+                                        <option value="cnpj">🏢 CNPJ - Pessoa Jurídica</option>
+                                        <option value="telefone">📱 Telefone</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="queryValue">
+                                        <i class="fas fa-keyboard"></i>
+                                        <span id="valueLabel">Número do CPF</span>
+                                    </label>
+                                    <input 
+                                        type="text" 
+                                        id="queryValue" 
+                                        name="queryValue" 
+                                        placeholder="000.000.000-00"
+                                        required
+                                        autocomplete="off"
+                                    >
+                                    <small class="form-help" id="valueHelp">Digite apenas números</small>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <i class="fas fa-search"></i>
+                                Consultar
+                            </button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Loading -->
+                <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+                    <div class="loading-spinner">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <p>Consultando...</p>
+                    </div>
+                </div>
+                
+                <!-- Results Section -->
+                <section id="resultsSection" class="results-section" style="display: none;">
+                    <div class="results-header">
+                        <h2>Resultados da Consulta</h2>
+                        <div class="results-actions">
+                            <button onclick="copyResults()" class="btn btn-secondary">
+                                <i class="fas fa-copy"></i>
+                                Copiar JSON
+                            </button>
+                            <button onclick="exportResults()" class="btn btn-secondary">
+                                <i class="fas fa-download"></i>
+                                Exportar
+                            </button>
+                            <button onclick="clearResults()" class="btn btn-outline">
+                                <i class="fas fa-times"></i>
+                                Limpar
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Tabs -->
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="visual">
+                            <i class="fas fa-th-large"></i>
+                            Painel Visual
+                        </button>
+                        <button class="tab-btn" data-tab="json">
+                            <i class="fas fa-code"></i>
+                            JSON
+                        </button>
+                    </div>
+                    
+                    <!-- Tab Content -->
+                    <div class="tab-content">
+                        <!-- Visual Panel -->
+                        <div id="visualTab" class="tab-pane active">
+                            <div id="visualResults" class="visual-results"></div>
+                        </div>
+                        
+                        <!-- JSON Tab -->
+                        <div id="jsonTab" class="tab-pane">
+                            <pre id="jsonResults" class="json-viewer"></pre>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="page-section" id="historicoPage" data-page="historico" style="display: none;">
+                <section class="history-section">
+                    <div class="history-header">
+                        <div>
+                            <h2>Histórico de Consultas</h2>
+                            <p class="text-muted">Acompanhe todas as consultas realizadas recentemente.</p>
+                        </div>
+                        <div class="history-toolbar">
+                            <span class="chip chip-outline">
+                                <i class="fas fa-database"></i>
+                                <span id="historyCount">0</span> registros
+                            </span>
+                            <button class="btn btn-secondary" id="historyRefreshBtn">
+                                <i class="fas fa-rotate"></i>
+                                Atualizar
+                            </button>
+                            <button class="btn btn-outline" id="historyClearBtn">
+                                <i class="fas fa-broom"></i>
+                                Limpar histórico
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="historyLoading" class="history-loading" style="display: none;">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        <span>Carregando histórico...</span>
+                    </div>
+
+                    <div id="historyEmptyState" class="history-empty">
+                        <i class="fas fa-clock"></i>
+                        <h3>Nenhum registro até o momento</h3>
+                        <p>Realize sua primeira consulta para visualizar o histórico por aqui.</p>
+                        <button class="btn btn-primary" data-page-target="consulta">
+                            <i class="fas fa-search"></i>
+                            Fazer uma consulta
+                        </button>
+                    </div>
+
+                    <div id="historyTimeline" class="timeline"></div>
+                </section>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container"></div>
+    
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

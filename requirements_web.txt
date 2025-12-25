@@ -1,0 +1,16 @@
+# Storm Consultas - Web Application
+# Dependências Python
+
+# Flask Framework
+Flask>=3.0.0
+flask-cors>=4.0.0
+
+# HTTP Client
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Opcional (para produção)
+gunicorn>=21.2.0  # Servidor WSGI para produção
+redis>=5.0.0      # Cache (opcional)

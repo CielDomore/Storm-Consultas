@@ -1,0 +1,3020 @@
+[
+  {
+    "id": "3fb9656ea76545669a1d34d955b989b4",
+    "type": "cpf",
+    "query": "49040839700",
+    "masked_query": "490.408.397-00",
+    "user": "admin",
+    "timestamp": "2025-10-10T23:24:13.147172",
+    "summary": {
+      "title": "Consulta CPF",
+      "subtitle": "490.408.397-00",
+      "icon": "fas fa-id-card",
+      "status": null,
+      "details": []
+    },
+    "data": {
+      "status": 403,
+      "statusMsg": "Forbidden",
+      "reason": "Token vencido/inválido ou sem acesso ao módulo requisitado/Limite diário de consultas atingido.",
+      "contate": "Contate seu vendedor."
+    }
+  },
+  {
+    "id": "73f382d518114cf5b2b4946c0a19965b",
+    "type": "telefone",
+    "query": "22988391500",
+    "masked_query": "(22) 98839-1500",
+    "user": "admin",
+    "timestamp": "2025-10-09T00:19:02.864325",
+    "summary": {
+      "title": "Consulta Telefone",
+      "subtitle": "(22) 98839-1500",
+      "icon": "fas fa-phone",
+      "status": null,
+      "details": []
+    },
+    "data": {
+      "status": 403,
+      "statusMsg": "Forbidden",
+      "reason": "Token vencido/inválido ou sem acesso ao módulo requisitado/Limite diário de consultas atingido.",
+      "contate": "Contate seu vendedor."
+    }
+  },
+  {
+    "id": "c3b23285119c4288b8ee4668309c036d",
+    "type": "telefone",
+    "query": "22988391500",
+    "masked_query": "(22) 98839-1500",
+    "user": "admin",
+    "timestamp": "2025-10-09T00:18:53.833655",
+    "summary": {
+      "title": "Consulta Telefone",
+      "subtitle": "(22) 98839-1500",
+      "icon": "fas fa-phone",
+      "status": null,
+      "details": []
+    },
+    "data": {
+      "status": 403,
+      "statusMsg": "Forbidden",
+      "reason": "Token vencido/inválido ou sem acesso ao módulo requisitado/Limite diário de consultas atingido.",
+      "contate": "Contate seu vendedor."
+    }
+  },
+  {
+    "id": "476a3a11822449c1b1c8fd9d0d79db42",
+    "type": "cpf",
+    "query": "49040839700",
+    "masked_query": "490.408.397-00",
+    "user": "admin",
+    "timestamp": "2025-10-08T21:42:23.510516",
+    "summary": {
+      "title": "ANA ROSA FLORENCO",
+      "subtitle": "490.408.397-00",
+      "icon": "fas fa-id-card",
+      "status": {
+        "label": "Situação cadastral",
+        "value": "REGULAR",
+        "tone": "success"
+      },
+      "details": [
+        {
+          "label": "Nascimento",
+          "value": "05/11/1933"
+        },
+        {
+          "label": "Mãe",
+          "value": "FRANCISCA DE JESUS"
+        },
+        {
+          "label": "Score CSB",
+          "value": "403 (MEDIO)"
+        }
+      ]
+    },
+    "data": {
+      "status": 200,
+      "foto": {
+        "foto": null,
+        "assinatura": null,
+        "caracteristicas": []
+      },
+      "DadosBasicos": {
+        "nome": "ANA ROSA FLORENCO",
+        "cpf": "49040839700",
+        "cns": "160978271220006",
+        "dataNascimento": "05/11/1933",
+        "sexo": "F - FEMININO",
+        "cor": "PRETA",
+        "nomeMae": "FRANCISCA DE JESUS",
+        "nomePai": "EUCLIDES ROSA",
+        "municipioNascimento": "MIRACEMA",
+        "escolaridade": "Sem informação.",
+        "estadoCivil": "",
+        "nacionalidade": "BRASILEIRA",
+        "conjuge": [],
+        "obito": {
+          "obito": "NÃO",
+          "dataObito": "Não consta."
+        },
+        "situacaoCadastral": {
+          "codigoSituacaoCadastral": "2",
+          "descricaoSituacaoCadastral": "REGULAR",
+          "dataSituacaoCadastral": "2019-12-23 00:00:00"
+        }
+      },
+      "DadosEconomicos": {
+        "renda": "",
+        "poderAquisitivo": {
+          "codigoPoderAquisitivo": 0,
+          "poderAquisitivoDescricao": "Sem descrição.",
+          "rendaPoderAquisitivo": 0,
+          "codigoFaixaRenda": "",
+          "faixaPoderAquisitivo": "Sem descrição."
+        },
+        "score": {
+          "scoreCSB": "403",
+          "scoreCSBFaixaRisco": "MEDIO",
+          "scoreCSBA": "590",
+          "scoreCSBAFaixaRisco": "BAIXO"
+        },
+        "serasaMosaic": {
+          "codigoMosaic": "H29",
+          "descricaoMosaic": "Comunidades do litoral",
+          "classeMosaic": "Massa Trabalhadora Urbana",
+          "codigoMosaicNovo": "F20",
+          "descricaoMosaicNovo": "Jovens idosos urbanos e dinâmicos",
+          "classeMosaicNovo": "Envelhecendo no Século XXI",
+          "codigoMosaicSecundario": "F21",
+          "descricaoMosaicSecundario": "Idosos remediados do interior",
+          "classeMosaicSecundario": "Envelhecendo no Século XXI",
+          "observação": "Para mais assertividade, levar em consideração o mosaic novo."
+        }
+      },
+      "profissao": {
+        "cbo": "",
+        "cboDescricao": "Sem descrição.",
+        "pis": 0
+      },
+      "empregos": [],
+      "empresas": [
+        {
+          "cnpj": "24388857000199",
+          "tipoRelacao": "QSA",
+          "relacao": "PRESIDENTE",
+          "admissao": "08/03/2016",
+          "demissao": "31/12/9999"
+        },
+        {
+          "cnpj": "24388857000199",
+          "tipoRelacao": "REPRESENTANTELEGAL",
+          "relacao": "",
+          "admissao": "21/01/2019",
+          "demissao": "31/12/9999"
+        }
+      ],
+      "registroGeral": {
+        "rgNumero": "57865768",
+        "orgaoEmissor": "OUTROS EMISSORES",
+        "ufEmissao": "RJ",
+        "dataEmissao": "1980-07-30"
+      },
+      "tituloEleitor": {
+        "tituloEleitorNumero": 0,
+        "zonaTitulo": 0,
+        "secaoTitulo": 0
+      },
+      "enderecos": [
+        {
+          "tipoLogradouro": "",
+          "logradouro": "JANDIRA ALVIM BRAGA",
+          "logradouroNumero": "539",
+          "complemento": "",
+          "bairro": "CEHAB",
+          "cidade": "MIRACEMA",
+          "uf": "RJ",
+          "cep": "28460000"
+        }
+      ],
+      "telefones": [
+        {
+          "telefone": "22988391500",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988426686",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988315048",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988028745",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22992926457",
+          "status": "NO",
+          "tipo": "NO",
+          "operadora": "CLARO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22998913653",
+          "status": "BARRADO",
+          "tipo": "MOVEL PREPAGO",
+          "operadora": "VIVO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22997919670",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "21997466360",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22999172444",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        }
+      ],
+      "emails": [],
+      "parentes": [
+        {
+          "nomeParente": "GILCE HELENA FLORENCO DE OLIVEIRA",
+          "cpfParente": "87577020710",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "ADRIANA FLORENCO DA SILVA",
+          "cpfParente": "13284020705",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "SEBASTIAO AUGUSTO FLORENCO",
+          "cpfParente": "00660721740",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "FRANCISCA MARGARIDA FLORENCO DOS SANTOS",
+          "cpfParente": "00318948796",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "KAYO FABIO FLORENCO DOS SANOS",
+          "cpfParente": "13145332740",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "ARIANA FLORENCO DA SILVA",
+          "cpfParente": "12684467773",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "FRANCISCA DE JESUS",
+          "cpfParente": "",
+          "grauParentesco": "MAE"
+        },
+        {
+          "nomeParente": "JOAO BATISTA FLORENCO",
+          "cpfParente": "80041914791",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "EDMAR FLORENCO",
+          "cpfParente": "67553192791",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "ALEXANDRA FLORENCO DA SILVA FERRAZ",
+          "cpfParente": "11467946737",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "GIRLENE FLORENCO DE OLIVEIRA",
+          "cpfParente": "10202084736",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "KESLEY FELIPE FLORENCO DOS SANTOS",
+          "cpfParente": "01241032270",
+          "grauParentesco": "NETA(O)"
+        }
+      ],
+      "DadosImposto": [
+        {
+          "cpf": "49040839700",
+          "banco": "",
+          "agencia": "0000",
+          "lote": "0",
+          "ano": "2017",
+          "dataLote": "",
+          "status": "SUA DECLARACAO NAO CONSTA NA BASE DE DADOS DA RECEITA FEDERAL"
+        }
+      ],
+      "beneficios": [
+        {
+          "tipo": "auxilioEmergencial",
+          "beneficio": "AUXILIO EMERGENCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bolsaFamilia",
+          "beneficio": "BOLSA FAMILIA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bpc",
+          "beneficio": "BENEFICIO PRESTACAO CONTINUADA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "inss",
+          "beneficio": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        }
+      ],
+      "listaDocumentos": {
+        "CNS": [
+          {
+            "numeroCNS": "160978271220006",
+            "dataAtribuicao": "2006-09-02T01:45:54-03:00",
+            "tipoCartao": "P",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          },
+          {
+            "numeroCNS": "709803053059291",
+            "dataAtribuicao": "2012-10-17T01:11:16-03:00",
+            "tipoCartao": "D",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          }
+        ],
+        "outros": {
+          "Identidade": {
+            "xmlns:doc": "http://servicos.saude.gov.br/schema/corporativo/documento/v1r2/documentos",
+            "identificador": "00000000000038903038",
+            "numeroIdentidade": "57865768",
+            "dataExpedicao": "1980-07-30",
+            "OrgaoEmissor": {
+              "xmlns:iden": "http://servicos.saude.gov.br/schema/corporativo/documento/v1r1/identidade",
+              "codigoOrgaoEmissor": "81",
+              "nomeOrgaoEmissor": "OUTROS EMISSORES",
+              "siglaOrgaoEmissor": "OUT"
+            },
+            "siglaUF": "RJ"
+          }
+        }
+      },
+      "imunoBiologicos": [
+        {
+          "VacinaNumDose": "2",
+          "PacienteEnderecoCep": "28460",
+          "PacienteRacaCorValor": "PRETA",
+          "VacinaFabricanteReferencia": "Organization/33781055000135",
+          "DataImportacaoRnds": "2021-06-10T13:56:45.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "49040839700",
+          "Timestamp": "2022-02-05T02:43:02.947Z",
+          "VacinaProfissionalAplicador": "Practitioner/700907965391798",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "2",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 ASTRAZENECA/FIOCRUZ - COVISHIELD",
+          "EstalecimentoNoFantasia": "USF MARIA DA GLORIA M PADILHA",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE MIRACEMA",
+          "PacienteNomeMae": "FRANCISCA DE JESUS",
+          "PacienteEnumSexoBiologico": "F",
+          "Status": "final",
+          "VacinaDataAplicacao": "2021-06-02T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Pessoas de 80 anos ou mais",
+          "SistemaOrigem": "Novo PNI",
+          "EstabelecimentoMunicipioNome": "MIRACEMA",
+          "VacinaCategoriaNome": "Faixa Etária",
+          "EstabelecimentoValor": "3282449",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "85",
+          "VacinaFabricanteNome": "ASTRAZENECA/FIOCRUZ",
+          "PacienteCns": "709803053059291",
+          "VacinaProfissionalAplicadorNome": "THAYS TOSTES MARQUES",
+          "EstabelecimentoUf": "RJ",
+          "PacienteEnderecoNmMunicipio": "MIRACEMA",
+          "EstabelecimentoMunicipioCodigo": "330300",
+          "VacinaCategoriaCodigo": "2",
+          "PacienteEnderecoBairro": "VIRADOURO",
+          "PacienteNome": "ANA ROSA FLORENCO",
+          "PacienteEnderecoUf": "RJ",
+          "PacienteEnderecoCoIbgeMunicipio": "330300",
+          "VacinaGrupoAtendimentoCodigo": "205",
+          "PacienteDataNascimento": "1933-11-05",
+          "VacinaDescricaoDose": "2ª Dose",
+          "VacinaLote": "214VCD104Z"
+        },
+        {
+          "VacinaNumDose": "38",
+          "PacienteEnderecoCep": "28460",
+          "PacienteRacaCorValor": "PRETA",
+          "VacinaFabricanteReferencia": "Organization/30587",
+          "DataImportacaoRnds": "2022-07-14T12:32:10.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "49040839700",
+          "Timestamp": "2022-07-15T09:20:16.036Z",
+          "VacinaProfissionalAplicador": "Practitioner/700907965391798",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "2",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 JANSSEN - Ad26.COV2.S",
+          "EstalecimentoNoFantasia": "USF MARIA DA GLORIA M PADILHA",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE MIRACEMA",
+          "PacienteNomeMae": "FRANCISCA DE JESUS",
+          "PacienteEnumSexoBiologico": "F",
+          "Status": "final",
+          "VacinaDataAplicacao": "2022-04-25T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Pessoas de 80 anos ou mais",
+          "SistemaOrigem": "Novo PNI",
+          "EstabelecimentoMunicipioNome": "MIRACEMA",
+          "VacinaCategoriaNome": "Faixa Etária",
+          "EstabelecimentoValor": "3282449",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "88",
+          "VacinaFabricanteNome": "JANSSEN",
+          "PacienteCns": "709803053059291",
+          "VacinaProfissionalAplicadorNome": "THAYS TOSTES MARQUES",
+          "EstabelecimentoUf": "RJ",
+          "PacienteEnderecoNmMunicipio": "MIRACEMA",
+          "EstabelecimentoMunicipioCodigo": "330300",
+          "VacinaCategoriaCodigo": "2",
+          "PacienteEnderecoBairro": "VIRADOURO",
+          "PacienteNome": "ANA ROSA FLORENCO",
+          "PacienteEnderecoUf": "RJ",
+          "PacienteEnderecoCoIbgeMunicipio": "330300",
+          "VacinaGrupoAtendimentoCodigo": "205",
+          "PacienteDataNascimento": "1933-11-05",
+          "VacinaDescricaoDose": "Reforço",
+          "VacinaLote": "203G21A"
+        }
+      ],
+      "pep": [],
+      "vizinhos": [
+        {
+          "nome": "BARBARA DA SILVA",
+          "cpf": "09897861700",
+          "dataNascimento": "16/10/1979",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DAS GRACAS DA SILVA"
+        },
+        {
+          "nome": "WANDA MARIA DE AGUIAR GATTO",
+          "cpf": "01745776729",
+          "dataNascimento": "27/04/1939",
+          "idade": 86,
+          "sexo": "F - FEMININO",
+          "nomeMae": "IRENE MARIA DE AGUIAR"
+        },
+        {
+          "nome": "MARCOS FELIPE DO NASCIMENTO GONCALVES",
+          "cpf": "10400556723",
+          "dataNascimento": "05/04/1989",
+          "idade": 36,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA C P NASCIMENTO GONCALVES"
+        },
+        {
+          "nome": "ANDREZA MARTINS DE OLIVEIRA",
+          "cpf": "08844746743",
+          "dataNascimento": "19/02/1976",
+          "idade": 49,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DAS GRACAS MARTINS DE OLIVEIRA"
+        },
+        {
+          "nome": "PEDRO PEREIRA JUNIOR",
+          "cpf": "09321084746",
+          "dataNascimento": "16/05/1977",
+          "idade": 48,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "VERA LUCIA OLIVEIRA PEREIRA"
+        },
+        {
+          "nome": "IVONEY LARANJA FERREIRA",
+          "cpf": "01773190709",
+          "dataNascimento": "05/03/1971",
+          "idade": 54,
+          "sexo": "F - FEMININO",
+          "nomeMae": "VANDA LARANJA FERREIRA"
+        },
+        {
+          "nome": "ELISANGELA SIMPLICIO DA SILVA DE SOUZA",
+          "cpf": "11041316763",
+          "dataNascimento": "08/10/1979",
+          "idade": 46,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA AUXILIADORA SIMPLICIO DA SILVA"
+        },
+        {
+          "nome": "BRIGIDA ALVES MOREIRA JUSTO",
+          "cpf": "10041896726",
+          "dataNascimento": "26/02/1961",
+          "idade": 64,
+          "sexo": "F - FEMININO",
+          "nomeMae": "IOLANDA DA SILVA MOREIRA"
+        },
+        {
+          "nome": "DIONISIA ANA DE SOUZA",
+          "cpf": "02040562761",
+          "dataNascimento": "21/07/1944",
+          "idade": 81,
+          "sexo": "F - FEMININO",
+          "nomeMae": "ANA FRANCISCA DE SANUEL"
+        },
+        {
+          "nome": "ROSALINA APARECIDA SAMUEL DA SILVA",
+          "cpf": "03872979604",
+          "dataNascimento": "29/07/1958",
+          "idade": 67,
+          "sexo": "F - FEMININO",
+          "nomeMae": "JOVELINA RODRIGUES"
+        },
+        {
+          "nome": "CARLOS AUGUSTO GONCALVES ARANTES",
+          "cpf": "00716093774",
+          "dataNascimento": "08/11/1967",
+          "idade": 57,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA GLORIA GONCALVES ARANTES"
+        },
+        {
+          "nome": "SEBASTIANA DA COSTA RODRIGUES",
+          "cpf": "10192755706",
+          "dataNascimento": "24/07/1970",
+          "idade": 55,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MADALENA MARIA DA COSTA"
+        },
+        {
+          "nome": "ANTONIO DE PADUA COUTO CAMPOS",
+          "cpf": "91760690791",
+          "dataNascimento": "13/06/1967",
+          "idade": 58,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "AUREA COUTO CAMPOS"
+        },
+        {
+          "nome": "MARCIONI DE ALVIM LETIERI",
+          "cpf": "57000352787",
+          "dataNascimento": "18/07/1958",
+          "idade": 67,
+          "sexo": "N/I",
+          "nomeMae": "MARIA APPARECIDA ALVIM LETIERI"
+        },
+        {
+          "nome": "MARIA DE FATIMA GONCALVES",
+          "cpf": "61648299768",
+          "dataNascimento": "16/02/1956",
+          "idade": 69,
+          "sexo": "F - FEMININO",
+          "nomeMae": "CONCEICAO CLARA DA SILVA"
+        },
+        {
+          "nome": "ALDA MARIA TOSTES BRAGA",
+          "cpf": "01077134703",
+          "dataNascimento": "18/09/1971",
+          "idade": 54,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DA GRACA TOSTES BRAGA"
+        },
+        {
+          "nome": "ELAINE CRISTINA DE SOUZA",
+          "cpf": "09217503746",
+          "dataNascimento": "28/04/1980",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "DIONIZIA ANA DE SOUZA"
+        },
+        {
+          "nome": "MARIO LUIS FERNANDES DA SILVA",
+          "cpf": "04193009700",
+          "dataNascimento": "22/12/1970",
+          "idade": 54,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA FERNANDES DA SILVA"
+        },
+        {
+          "nome": "JARANEY CAMACHO PEREIRA",
+          "cpf": "68069006749",
+          "dataNascimento": "29/04/1962",
+          "idade": 63,
+          "sexo": "N/I",
+          "nomeMae": "JURACY PAVAN CAMACHO"
+        },
+        {
+          "nome": "MARCIA VENANCIO DA GAMA BOCAFOLI",
+          "cpf": "09434246741",
+          "dataNascimento": "08/11/1982",
+          "idade": 42,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA C SANTOS VENANCIO GAMA"
+        }
+      ],
+      "internet": [],
+      "comprasId": [],
+      "perfilConsumo": {
+        "credito_pessoal_pre_aprovado": false,
+        "credito_imobiliario_pre_aprovado": false,
+        "financiamento_de_veiculo_pre_aprovado": false,
+        "classe_media": false,
+        "debito_autmatico": false,
+        "possui_luxo": false,
+        "possui_investimentos": false,
+        "possui_cartao_de_credito": false,
+        "possui_multiplos_cartoes": false,
+        "possui_conta_alto_padrao": false,
+        "possui_cartao_black": false,
+        "possui_cartao_prime": false,
+        "possui_celular_pre_pago": true,
+        "possui_celular_pos_pago": false,
+        "possui_milhas_acumuladas": false,
+        "possui_casa_propria": false,
+        "possui_descontos": false,
+        "possui_contas_correntes": false,
+        "possui_seguro_automotivo": false,
+        "possui_previdencia_privada": false,
+        "possui_internet_banking": false,
+        "possui_token_instalado": false,
+        "realizou_viagens": false,
+        "credito_pessoal": "19% de probabilidade positiva.",
+        "financiamento_veiculo": "7% de probabilidade positiva.",
+        "compra_internet": "21% de probabilidade positiva.",
+        "multiplos_cartoes": "31% de probabilidade positiva.",
+        "cartao_prime": "26% de probabilidade positiva.",
+        "tv_cabo": "16% de probabilidade positiva.",
+        "banda_larga": "17% de probabilidade positiva.",
+        "casa_propria": "21% de probabilidade positiva.",
+        "celular_pre_pago": "53% de probabilidade positiva.",
+        "celular_pos_pago": "44% de probabilidade positiva.",
+        "credito_mobiliario": "19% de probabilidade positiva.",
+        "seguro_automotivo": "24% de probabilidade positiva.",
+        "seguro_saude": "21% de probabilidade positiva.",
+        "seguro_vida": "18% de probabilidade positiva.",
+        "seguro_residencial": "35% de probabilidade positiva.",
+        "investimentos": "28% de probabilidade positiva.",
+        "consignado": "64% de probabilidade positiva.",
+        "previdencia_privada": "34% de probabilidade positiva.",
+        "resgate_milhas": "11% de probabilidade positiva.",
+        "cacador_descontos": "12% de probabilidade positiva.",
+        "fitness": "18% de probabilidade positiva.",
+        "turismo": "6% de probabilidade positiva.",
+        "luxo": false,
+        "cinefilo": "24% de probabilidade positiva.",
+        "transporte_publico": "18% de probabilidade positiva.",
+        "jogos_online": "18% de probabilidade positiva.",
+        "video_game": "24% de probabilidade positiva.",
+        "early_adopters": "17% de probabilidade positiva."
+      },
+      "servidor_siape": {
+        "ID_Servidor": "",
+        "Registros_Servidor": [],
+        "Remuneracoes_Servidor": [],
+        "Afastamentos_Servidor": [],
+        "Observacoes_Servidor": []
+      },
+      "flags": {
+        "__pessoa_exposta_politicamente__": false,
+        "__beneficiario_auxilios__": false,
+        "__servidor_publico_siape__": ""
+      },
+      "debug_info": []
+    }
+  },
+  {
+    "id": "9080e6725e704d009b0edde2e7dd60e7",
+    "type": "telefone",
+    "query": "22988391500",
+    "masked_query": "(22) 98839-1500",
+    "user": "admin",
+    "timestamp": "2025-10-08T21:42:01.362517",
+    "summary": {
+      "title": "ANA ROSA FLORENCO",
+      "subtitle": "(22) 98839-1500",
+      "icon": "fas fa-phone",
+      "status": null,
+      "details": []
+    },
+    "data": {
+      "status": 200,
+      "total": 2,
+      "msg": [
+        {
+          "cpf_cnpj": "49040839700",
+          "nome": "ANA ROSA FLORENCO",
+          "endereco": []
+        },
+        {
+          "cpf_cnpj": "49040839700",
+          "nome": "ANA ROSA FLORENCO",
+          "endereco": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "be1bec00a61542c2be12d2c2ae379678",
+    "type": "cpf",
+    "query": "13836698803",
+    "masked_query": "138.366.988-03",
+    "user": "admin",
+    "timestamp": "2025-10-08T01:54:49.616912",
+    "summary": {
+      "title": "JAIR MARIA DO ESPIRITO SANTO",
+      "subtitle": "138.366.988-03",
+      "icon": "fas fa-id-card",
+      "status": {
+        "label": "Situação cadastral",
+        "value": "REGULAR",
+        "tone": "success"
+      },
+      "details": [
+        {
+          "label": "Nascimento",
+          "value": "04/08/1970"
+        },
+        {
+          "label": "Mãe",
+          "value": "MARIA DE LOURDES DE E SANTO"
+        },
+        {
+          "label": "Score CSB",
+          "value": "697 (BAIXO)"
+        }
+      ]
+    },
+    "data": {
+      "status": 200,
+      "foto": {
+        "foto": null,
+        "assinatura": null,
+        "caracteristicas": []
+      },
+      "DadosBasicos": {
+        "nome": "JAIR MARIA DO ESPIRITO SANTO",
+        "cpf": "13836698803",
+        "cns": "123820035630009",
+        "dataNascimento": "04/08/1970",
+        "sexo": "M - MASCULINO",
+        "cor": "SEM INFORMACAO",
+        "nomeMae": "MARIA DE LOURDES DE E SANTO",
+        "nomePai": "SEM INFORMAÇÃO",
+        "municipioNascimento": "INVALIDO",
+        "escolaridade": "ENSINO MEDIO COMPLETO",
+        "estadoCivil": "",
+        "nacionalidade": "BRASILEIRA",
+        "conjuge": [],
+        "obito": {
+          "obito": "NÃO",
+          "dataObito": "Não consta."
+        },
+        "situacaoCadastral": {
+          "codigoSituacaoCadastral": "2",
+          "descricaoSituacaoCadastral": "REGULAR",
+          "dataSituacaoCadastral": "2019-08-26 00:00:00"
+        }
+      },
+      "DadosEconomicos": {
+        "renda": "3839,94",
+        "poderAquisitivo": {
+          "codigoPoderAquisitivo": "4",
+          "poderAquisitivoDescricao": "MEDIO",
+          "rendaPoderAquisitivo": "3839,9374080933039",
+          "codigoFaixaRenda": "6",
+          "faixaPoderAquisitivo": "De R$ 1630 at? R$ 4082"
+        },
+        "score": {
+          "scoreCSB": "697",
+          "scoreCSBFaixaRisco": "BAIXO",
+          "scoreCSBA": "719",
+          "scoreCSBAFaixaRisco": "BAIXISSIMO RISCO"
+        },
+        "serasaMosaic": {
+          "codigoMosaic": "G26",
+          "descricaoMosaic": "Operários Aposentados da Periferia",
+          "classeMosaic": "Donos de Negócio",
+          "codigoMosaicNovo": "E18",
+          "descricaoMosaicNovo": "Operários da vila",
+          "classeMosaicNovo": "Adultos Urbanos Estabelecidos",
+          "codigoMosaicSecundario": "E16",
+          "descricaoMosaicSecundario": "Amadurecendo confortavelmente no interior",
+          "classeMosaicSecundario": "Adultos Urbanos Estabelecidos",
+          "observação": "Para mais assertividade, levar em consideração o mosaic novo."
+        }
+      },
+      "profissao": {
+        "cbo": "415205",
+        "cboDescricao": "Carteiro",
+        "pis": "12382003563"
+      },
+      "empregos": [
+        {
+          "cbo": "415205",
+          "cboDescricao": "Carteiro",
+          "renda": "R$ 1576.7",
+          "dataAdmissao": "13/11/2008",
+          "cnpjEmpregador": "34028316829558",
+          "razaoSocialEmpregador": "CDD FLORIDA"
+        }
+      ],
+      "empresas": [
+        {
+          "cnpj": "34028316584504",
+          "tipoRelacao": "Employee",
+          "relacao": "",
+          "admissao": "01/01/2000",
+          "demissao": "13/11/2008"
+        },
+        {
+          "cnpj": "34028316829558",
+          "tipoRelacao": "Employee",
+          "relacao": "",
+          "admissao": "08/12/1995",
+          "demissao": "31/12/9999"
+        }
+      ],
+      "registroGeral": null,
+      "tituloEleitor": {
+        "tituloEleitorNumero": 0,
+        "zonaTitulo": 0,
+        "secaoTitulo": 0
+      },
+      "enderecos": [
+        {
+          "tipoLogradouro": "R",
+          "logradouro": "SALVADOR CORREA MOREIRA",
+          "logradouroNumero": "46",
+          "complemento": "",
+          "bairro": "CIDADE NOVA JACAREI",
+          "cidade": "JACAREI",
+          "uf": "SP",
+          "cep": "12325090"
+        },
+        {
+          "tipoLogradouro": "AV",
+          "logradouro": "PAULO SETUBAL",
+          "logradouroNumero": "120",
+          "complemento": "",
+          "bairro": "CJ S BENEDITO",
+          "cidade": "JACAREI",
+          "uf": "SP",
+          "cep": "12310150"
+        },
+        {
+          "tipoLogradouro": "AV",
+          "logradouro": "JOAQUIM MIGUEL DE SIQUEIRA",
+          "logradouroNumero": "24",
+          "complemento": "",
+          "bairro": "CENTRO",
+          "cidade": "CABREUVA",
+          "uf": "SP",
+          "cep": "13318000"
+        },
+        {
+          "tipoLogradouro": "R",
+          "logradouro": "SALVADOR CORREA MORE",
+          "logradouroNumero": "42",
+          "complemento": "",
+          "bairro": "CID NOVA JACAR",
+          "cidade": "TRES LADEIRAS",
+          "uf": "PE",
+          "cep": "99999999"
+        },
+        {
+          "tipoLogradouro": "AV",
+          "logradouro": "WALTER DISNEY",
+          "logradouroNumero": "180",
+          "complemento": "",
+          "bairro": "CJ S BENEDITO",
+          "cidade": "JACAREI",
+          "uf": "SP",
+          "cep": "12310410"
+        },
+        {
+          "tipoLogradouro": "RUA",
+          "logradouro": "AV PAULO SETUBAL",
+          "logradouroNumero": "120",
+          "complemento": null,
+          "bairro": "CONJ SAO BENEDITO",
+          "cidade": "JACAREI",
+          "uf": "SP",
+          "cep": "12310170",
+          "sus": true
+        }
+      ],
+      "telefones": [
+        {
+          "telefone": "12997681991",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "1239534628",
+          "status": "Não informado",
+          "tipo": "TELEFONE RESIDENCIAL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12996276665",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12988866888",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "1233514027",
+          "status": "Não informado",
+          "tipo": "TELEFONE RESIDENCIAL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12991145253",
+          "status": "NO",
+          "tipo": "NO",
+          "operadora": "CLARO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12991835650",
+          "status": "NO",
+          "tipo": "NO",
+          "operadora": "CLARO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12991190578",
+          "status": "NO",
+          "tipo": "RESIDENCIAL",
+          "operadora": "NET",
+          "whatsapp": null
+        },
+        {
+          "telefone": "1239626294",
+          "status": "NO",
+          "tipo": "CELULAR",
+          "operadora": "NET",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12997663810",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12981411030",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12982741030",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12981757430",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "12982788398",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "1233546631",
+          "status": "Não informado",
+          "tipo": "FIXO",
+          "operadora": "Não informado",
+          "whatsapp": null
+        }
+      ],
+      "emails": [
+        {
+          "email": "jairmaria1970@gmail.com",
+          "prioridade": "MUITO ALTA",
+          "qualidade": "BOM",
+          "emailPessoal": "SIM",
+          "blacklist": "NÃO"
+        }
+      ],
+      "parentes": [
+        {
+          "nomeParente": "MONICA APARECIDA DOS SANTOS",
+          "cpfParente": "09864665812",
+          "grauParentesco": "CONJUGE"
+        },
+        {
+          "nomeParente": "VILMA NUNES DOS SANTOS",
+          "cpfParente": "27938016829",
+          "grauParentesco": "SOGRA"
+        },
+        {
+          "nomeParente": "M DE LOURDES DE E SANTO",
+          "cpfParente": "",
+          "grauParentesco": "MAE"
+        }
+      ],
+      "DadosImposto": [
+        {
+          "cpf": "13836698803",
+          "banco": "BANCO BRADESCO",
+          "agencia": "0395",
+          "lote": "4",
+          "ano": "2016",
+          "dataLote": "2016-09-15 00:00:00",
+          "status": "CREDITADA"
+        },
+        {
+          "cpf": "13836698803",
+          "banco": "",
+          "agencia": "",
+          "lote": "",
+          "ano": "2019",
+          "dataLote": "",
+          "status": "SUA DECLARACAO ESTA NA BASE DE DADOS DA RECEITA FEDERAL - PROCESSADA EM FILA DE RESTITUICAO"
+        },
+        {
+          "cpf": "13836698803",
+          "banco": "BANCO BRADESCO S.A.",
+          "agencia": "3956",
+          "lote": "4",
+          "ano": "2014",
+          "dataLote": "2014-09-15 00:00:00",
+          "status": "AGUARDANDO REAGENDAMENTO PELO CONTRIBUINTE "
+        },
+        {
+          "cpf": "13836698803",
+          "banco": "BANCO BRADESCO",
+          "agencia": "0395",
+          "lote": "3",
+          "ano": "2015",
+          "dataLote": "2015-08-17 00:00:00",
+          "status": "CREDITADA"
+        },
+        {
+          "cpf": "13836698803",
+          "banco": "BANCO BRADESCO",
+          "agencia": "0395",
+          "lote": "2",
+          "ano": "2018",
+          "dataLote": "2018-07-16 00:00:00",
+          "status": "CREDITADA"
+        },
+        {
+          "cpf": "13836698803",
+          "banco": "BANCO BRADESCO",
+          "agencia": "0395",
+          "lote": "4",
+          "ano": "2017",
+          "dataLote": "2017-09-15 00:00:00",
+          "status": "OS DADOS DA LIBERACAO DE SUA RESTITUICAO ESTAO DESCRITOS ABAIXO"
+        }
+      ],
+      "beneficios": [
+        {
+          "tipo": "auxilioEmergencial",
+          "beneficio": "AUXILIO EMERGENCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bolsaFamilia",
+          "beneficio": "BOLSA FAMILIA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bpc",
+          "beneficio": "BENEFICIO PRESTACAO CONTINUADA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "inss",
+          "beneficio": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        }
+      ],
+      "listaDocumentos": {
+        "CNS": [
+          {
+            "numeroCNS": "123820035630009",
+            "dataAtribuicao": "2007-07-16T16:28:49-03:00",
+            "tipoCartao": "P",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          },
+          {
+            "numeroCNS": "704209295772380",
+            "dataAtribuicao": "2012-05-07T18:46:16-03:00",
+            "tipoCartao": "D",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          },
+          {
+            "numeroCNS": "706808793698328",
+            "dataAtribuicao": "2012-07-11T13:19:42-03:00",
+            "tipoCartao": "P",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          },
+          {
+            "numeroCNS": "898000174798662",
+            "dataAtribuicao": "2007-07-16T16:28:49-03:00",
+            "tipoCartao": "P",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          }
+        ],
+        "outros": null
+      },
+      "imunoBiologicos": [
+        {
+          "VacinaNumDose": "2",
+          "PacienteEnderecoCep": "12310",
+          "PacienteRacaCorValor": "SEM INFORMACAO",
+          "VacinaFabricanteReferencia": null,
+          "DataImportacaoRnds": "2021-08-07T03:00:00.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "13836698803",
+          "Timestamp": "2022-03-18T02:42:17.496Z",
+          "VacinaProfissionalAplicador": "Practitioner/980016004353022",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "99",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 ASTRAZENECA/FIOCRUZ - COVISHIELD",
+          "EstalecimentoNoFantasia": "UMSF VILA ZEZE",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE JACAREI",
+          "PacienteNomeMae": "M DE LOURDES DE E SANTO",
+          "PacienteEnumSexoBiologico": "M",
+          "Status": "final",
+          "VacinaDataAplicacao": "2021-08-07T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Diabetes Mellitus",
+          "SistemaOrigem": "VACIVIDA",
+          "EstabelecimentoMunicipioNome": "JACAREI",
+          "VacinaCategoriaNome": "Comorbidades",
+          "EstabelecimentoValor": "2084961",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "85",
+          "VacinaFabricanteNome": "ASTRAZENECA/FIOCRUZ",
+          "PacienteCns": "123820035630009",
+          "VacinaProfissionalAplicadorNome": "FERNANDA DANIELE RODRIGUES DOS SANTOS",
+          "EstabelecimentoUf": "SP",
+          "PacienteEnderecoNmMunicipio": "JACAREI",
+          "EstabelecimentoMunicipioCodigo": "352440",
+          "VacinaCategoriaCodigo": "1",
+          "PacienteEnderecoBairro": "CONJ SAO BENEDITO",
+          "PacienteNome": "JAIR MARIA DO ESPIRITO SANTO",
+          "PacienteEnderecoUf": "SP",
+          "PacienteEnderecoCoIbgeMunicipio": "352440",
+          "VacinaGrupoAtendimentoCodigo": "103",
+          "PacienteDataNascimento": "1970-08-04",
+          "VacinaDescricaoDose": "2ª Dose",
+          "VacinaLote": "216VCD206Z"
+        },
+        {
+          "VacinaNumDose": "1",
+          "PacienteEnderecoCep": "12310",
+          "PacienteRacaCorValor": "SEM INFORMACAO",
+          "VacinaFabricanteReferencia": null,
+          "DataImportacaoRnds": "2021-05-15T03:00:00.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "13836698803",
+          "Timestamp": "2022-03-18T01:41:21.725Z",
+          "VacinaProfissionalAplicador": "Practitioner/210170912600003",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "99",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 ASTRAZENECA/FIOCRUZ - COVISHIELD",
+          "EstalecimentoNoFantasia": "UMSF VILA ZEZE",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE JACAREI",
+          "PacienteNomeMae": "M DE LOURDES DE E SANTO",
+          "PacienteEnumSexoBiologico": "M",
+          "Status": "final",
+          "VacinaDataAplicacao": "2021-05-15T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Diabetes Mellitus",
+          "SistemaOrigem": "VACIVIDA",
+          "EstabelecimentoMunicipioNome": "JACAREI",
+          "VacinaCategoriaNome": "Comorbidades",
+          "EstabelecimentoValor": "2084961",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "85",
+          "VacinaFabricanteNome": "ASTRAZENECA/FIOCRUZ",
+          "PacienteCns": "123820035630009",
+          "VacinaProfissionalAplicadorNome": "TEREZA CRISTINA IABLONSKI HENRIQUE",
+          "EstabelecimentoUf": "SP",
+          "PacienteEnderecoNmMunicipio": "JACAREI",
+          "EstabelecimentoMunicipioCodigo": "352440",
+          "VacinaCategoriaCodigo": "1",
+          "PacienteEnderecoBairro": "CONJ SAO BENEDITO",
+          "PacienteNome": "JAIR MARIA DO ESPIRITO SANTO",
+          "PacienteEnderecoUf": "SP",
+          "PacienteEnderecoCoIbgeMunicipio": "352440",
+          "VacinaGrupoAtendimentoCodigo": "103",
+          "PacienteDataNascimento": "1970-08-04",
+          "VacinaDescricaoDose": "1ª Dose",
+          "VacinaLote": "ABX0529"
+        },
+        {
+          "VacinaNumDose": "38",
+          "PacienteEnderecoCep": "12310",
+          "PacienteRacaCorValor": "SEM INFORMACAO",
+          "VacinaFabricanteReferencia": null,
+          "DataImportacaoRnds": "2022-03-16T17:03:10.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "13836698803",
+          "Timestamp": "2022-05-03T17:57:51.960Z",
+          "VacinaProfissionalAplicador": "Practitioner/980016292971436",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "99",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 PFIZER - COMIRNATY",
+          "EstalecimentoNoFantasia": "UMSF VILA ZEZE",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE JACAREI",
+          "PacienteNomeMae": "M DE LOURDES DE E SANTO",
+          "PacienteEnumSexoBiologico": "M",
+          "Status": "final",
+          "VacinaDataAplicacao": "2022-02-18T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Pessoas de 18 a 64 anos",
+          "SistemaOrigem": "VACIVIDA",
+          "EstabelecimentoMunicipioNome": "JACAREI",
+          "VacinaCategoriaNome": "Faixa Etária",
+          "EstabelecimentoValor": "2084961",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "87",
+          "VacinaFabricanteNome": "PFIZER",
+          "PacienteCns": "704209295772380",
+          "VacinaProfissionalAplicadorNome": "CLAUDIA APARECIDA DOS SANTOS",
+          "EstabelecimentoUf": "SP",
+          "PacienteEnderecoNmMunicipio": "JACAREI",
+          "EstabelecimentoMunicipioCodigo": "352440",
+          "VacinaCategoriaCodigo": "2",
+          "PacienteEnderecoBairro": "CONJ SAO BENEDITO",
+          "PacienteNome": "JAIR MARIA DO ESPIRITO SANTO",
+          "PacienteEnderecoUf": "SP",
+          "PacienteEnderecoCoIbgeMunicipio": "352440",
+          "VacinaGrupoAtendimentoCodigo": "201",
+          "PacienteDataNascimento": "1970-08-04",
+          "VacinaDescricaoDose": "Reforço",
+          "VacinaLote": "FM2967"
+        }
+      ],
+      "pep": [],
+      "vizinhos": [
+        {
+          "nome": "CELSO HENRIQUE DE FARIA",
+          "cpf": "10089095804",
+          "dataNascimento": "27/02/1968",
+          "idade": 57,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARLY CYLENE DE FARIA"
+        },
+        {
+          "nome": "LARISSA JENNIFER MONTEIRO",
+          "cpf": "33419869878",
+          "dataNascimento": "26/06/1997",
+          "idade": 28,
+          "sexo": "F - FEMININO",
+          "nomeMae": "IVONE APARECIDA LEMES MONTEIRO"
+        },
+        {
+          "nome": "MILTON SANTOS",
+          "cpf": "07373297854",
+          "dataNascimento": "18/10/1965",
+          "idade": 59,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA EMILIA SANTOS"
+        },
+        {
+          "nome": "ANGELA MARIA MATEUS",
+          "cpf": "08759024801",
+          "dataNascimento": "05/12/1966",
+          "idade": 58,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA FRANCISCA LANDIM MATEUS"
+        },
+        {
+          "nome": "TIAGO FELIPE DA ROSA",
+          "cpf": "34370281890",
+          "dataNascimento": "12/04/1991",
+          "idade": 34,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "TEREZINHA DA ROSA"
+        },
+        {
+          "nome": "DANILO DA SILVA RIOS LEITE",
+          "cpf": "23093709830",
+          "dataNascimento": "31/12/1987",
+          "idade": 37,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA DAS GRACAS DA SILVA"
+        },
+        {
+          "nome": "DIOGO DA SILVA",
+          "cpf": "41424319862",
+          "dataNascimento": "09/05/1991",
+          "idade": 34,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA APARECIDA SEBASTIAO DA SILVA"
+        },
+        {
+          "nome": "LUIS FELIPE LARA DE ASSIS",
+          "cpf": "41307873812",
+          "dataNascimento": "19/01/1993",
+          "idade": 32,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "SELMA IZAU LARA DE ASSIS"
+        },
+        {
+          "nome": "DAPHINY FERNANDA CARDOSO PALACIO",
+          "cpf": "41729968848",
+          "dataNascimento": "25/08/1993",
+          "idade": 32,
+          "sexo": "F - FEMININO",
+          "nomeMae": "ROSEMEIRE CARDOSO"
+        },
+        {
+          "nome": "ANA BEATRIZ DINIZ",
+          "cpf": "43302545819",
+          "dataNascimento": "07/01/1996",
+          "idade": 29,
+          "sexo": "F - FEMININO",
+          "nomeMae": "ANGELA CRISTINA DINIZ"
+        },
+        {
+          "nome": "GABRIELA LARA TEODORO",
+          "cpf": "47172427858",
+          "dataNascimento": "06/08/1999",
+          "idade": 26,
+          "sexo": "F - FEMININO",
+          "nomeMae": ""
+        },
+        {
+          "nome": "PEDRO HENRIQUE NOGUEIRA MANHAES",
+          "cpf": "49493350819",
+          "dataNascimento": "25/07/2000",
+          "idade": 25,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "KELLY CRISTINA NOGUEIRA LEANDRO"
+        },
+        {
+          "nome": "RODRIGO GONCALVES DE ALMEIDA",
+          "cpf": "56327245811",
+          "dataNascimento": "24/11/2001",
+          "idade": 23,
+          "sexo": "M - MASCULINO",
+          "nomeMae": ""
+        },
+        {
+          "nome": "GERALDA DE MELLO",
+          "cpf": "01942746830",
+          "dataNascimento": "09/03/1961",
+          "idade": 64,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA JOSE DE MELLO"
+        },
+        {
+          "nome": "RENATA CRISTINA AMERICO",
+          "cpf": "28339165828",
+          "dataNascimento": "08/02/1980",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DE LOURDES DE ARAUJO"
+        },
+        {
+          "nome": "WILIAN DE SOUZA",
+          "cpf": "29571771880",
+          "dataNascimento": "24/06/1976",
+          "idade": 49,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "GILDA LAZARA DE SOUZA"
+        },
+        {
+          "nome": "GENI DA CUNHA",
+          "cpf": "07248157830",
+          "dataNascimento": "18/10/1953",
+          "idade": 71,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA RODRIGUES DA CUNHA"
+        },
+        {
+          "nome": "KELLY CRISTINA NOGUEIRA LEANDRO",
+          "cpf": "26746591816",
+          "dataNascimento": "15/06/1977",
+          "idade": 48,
+          "sexo": "F - FEMININO",
+          "nomeMae": "TERESA CARDOSO NOGUEIRA"
+        },
+        {
+          "nome": "NEUZA PEREIRA",
+          "cpf": "01934950823",
+          "dataNascimento": "05/01/1960",
+          "idade": 65,
+          "sexo": "F - FEMININO",
+          "nomeMae": "ROSARIA BALBINA DA CONCEICAO"
+        }
+      ],
+      "internet": [],
+      "comprasId": [],
+      "perfilConsumo": {
+        "credito_pessoal_pre_aprovado": false,
+        "credito_imobiliario_pre_aprovado": true,
+        "financiamento_de_veiculo_pre_aprovado": false,
+        "classe_media": false,
+        "debito_autmatico": true,
+        "possui_luxo": true,
+        "possui_investimentos": false,
+        "possui_cartao_de_credito": true,
+        "possui_multiplos_cartoes": false,
+        "possui_conta_alto_padrao": false,
+        "possui_cartao_black": false,
+        "possui_cartao_prime": false,
+        "possui_celular_pre_pago": true,
+        "possui_celular_pos_pago": false,
+        "possui_milhas_acumuladas": true,
+        "possui_casa_propria": false,
+        "possui_descontos": false,
+        "possui_contas_correntes": false,
+        "possui_seguro_automotivo": false,
+        "possui_previdencia_privada": false,
+        "possui_internet_banking": false,
+        "possui_token_instalado": false,
+        "realizou_viagens": false,
+        "credito_pessoal": "14% de probabilidade positiva.",
+        "financiamento_veiculo": "17% de probabilidade positiva.",
+        "compra_internet": "98% de probabilidade positiva.",
+        "multiplos_cartoes": "33% de probabilidade positiva.",
+        "cartao_prime": "40% de probabilidade positiva.",
+        "tv_cabo": "81% de probabilidade positiva.",
+        "banda_larga": "11% de probabilidade positiva.",
+        "casa_propria": "31% de probabilidade positiva.",
+        "celular_pre_pago": "62% de probabilidade positiva.",
+        "celular_pos_pago": "40% de probabilidade positiva.",
+        "credito_mobiliario": "9% de probabilidade positiva.",
+        "seguro_automotivo": "18% de probabilidade positiva.",
+        "seguro_saude": "28% de probabilidade positiva.",
+        "seguro_vida": "25% de probabilidade positiva.",
+        "seguro_residencial": "44% de probabilidade positiva.",
+        "investimentos": "36% de probabilidade positiva.",
+        "consignado": "27% de probabilidade positiva.",
+        "previdencia_privada": "33% de probabilidade positiva.",
+        "resgate_milhas": "41% de probabilidade positiva.",
+        "cacador_descontos": "45% de probabilidade positiva.",
+        "fitness": "29% de probabilidade positiva.",
+        "turismo": "30% de probabilidade positiva.",
+        "luxo": "8% de probabilidade positiva.",
+        "cinefilo": "17% de probabilidade positiva.",
+        "transporte_publico": "23% de probabilidade positiva.",
+        "jogos_online": "23% de probabilidade positiva.",
+        "video_game": "49% de probabilidade positiva.",
+        "early_adopters": "39% de probabilidade positiva."
+      },
+      "servidor_siape": {
+        "ID_Servidor": "",
+        "Registros_Servidor": [],
+        "Remuneracoes_Servidor": [],
+        "Afastamentos_Servidor": [],
+        "Observacoes_Servidor": []
+      },
+      "flags": {
+        "__pessoa_exposta_politicamente__": false,
+        "__beneficiario_auxilios__": false,
+        "__servidor_publico_siape__": ""
+      },
+      "debug_info": []
+    }
+  },
+  {
+    "id": "ba9e928ae850441d8b3c2ca6e56aeef3",
+    "type": "telefone",
+    "query": "12991145253",
+    "masked_query": "(12) 99114-5253",
+    "user": "admin",
+    "timestamp": "2025-10-08T01:54:16.822562",
+    "summary": {
+      "title": "JAIR MARIA DO ESPIRITO SANTO",
+      "subtitle": "(12) 99114-5253",
+      "icon": "fas fa-phone",
+      "status": null,
+      "details": []
+    },
+    "data": {
+      "status": 200,
+      "total": 2,
+      "msg": [
+        {
+          "cpf_cnpj": "00013836698803",
+          "nome": "JAIR MARIA DO ESPIRITO SANTO",
+          "endereco": {
+            "tipoLogradouro": "AV",
+            "logradouro": "PAULO SETUBAL",
+            "logradouroNumero": "0000120",
+            "bairro": "CONJUNTO SAO BENEDITO",
+            "cidade": "JACAREI",
+            "uf": "SP",
+            "cep": "12310150"
+          }
+        },
+        {
+          "cpf_cnpj": "13836698803",
+          "nome": "JAIR MARIA DO ESPIRITO SANTO",
+          "dataNascimento": "04/08/1970",
+          "nomeMae": "MARIA DE LOURDES DE E SANTO",
+          "endereco": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "0a8fac4b86ec48cab7d550b7e4963141",
+    "type": "cnpj",
+    "query": "24388857000199",
+    "masked_query": "24.388.857/0001-99",
+    "user": "admin",
+    "timestamp": "2025-10-07T23:54:44.159246",
+    "summary": {
+      "title": "Consulta CNPJ",
+      "subtitle": "24.388.857/0001-99",
+      "icon": "fas fa-building",
+      "status": null,
+      "details": []
+    },
+    "data": {
+      "updated": "2025-09-13T00:00:00.000Z",
+      "taxId": "24388857000199",
+      "company": {
+        "id": 24388857,
+        "name": "CENTRO ESPIRITA SAO JORGE DE MIRACEMA",
+        "equity": null,
+        "nature": {
+          "id": 3220,
+          "text": "Organização Religiosa"
+        },
+        "size": {
+          "id": 5,
+          "acronym": "DEMAIS",
+          "text": "Demais"
+        },
+        "members": [
+          {
+            "since": "2016-03-08",
+            "role": {
+              "id": 16,
+              "text": "Presidente"
+            },
+            "person": {
+              "id": "9e1d3742-c9bb-4698-8c6a-a54dd851e24d",
+              "name": "Ana Rosa Florenco",
+              "type": "NATURAL",
+              "taxId": "***408397**",
+              "age": "81+"
+            }
+          }
+        ]
+      },
+      "alias": "Centro Espirita Sao Jorge de Miracema",
+      "founded": "2016-03-08",
+      "head": true,
+      "statusDate": "2016-03-08",
+      "status": {
+        "id": 2,
+        "text": "Ativa"
+      },
+      "address": {
+        "municipality": 3303005,
+        "street": "Rua Jandira Alvim Braga",
+        "number": "539",
+        "details": null,
+        "district": "Viradouro",
+        "city": "Miracema",
+        "state": "RJ",
+        "zip": "28460000",
+        "country": {
+          "id": 76,
+          "name": "Brasil"
+        }
+      },
+      "phones": [
+        {
+          "type": "MOBILE",
+          "area": "22",
+          "number": "98248766"
+        },
+        {
+          "type": "LANDLINE",
+          "area": "22",
+          "number": "38521942"
+        }
+      ],
+      "emails": [],
+      "mainActivity": {
+        "id": 9491000,
+        "text": "Atividades de organizações religiosas ou filosóficas"
+      },
+      "sideActivities": []
+    }
+  },
+  {
+    "id": "5c89b8ccc67b487283723701959b0162",
+    "type": "cpf",
+    "query": "49040839700",
+    "masked_query": "490.408.397-00",
+    "user": "admin",
+    "timestamp": "2025-10-07T23:53:59.337950",
+    "summary": {
+      "title": "ANA ROSA FLORENCO",
+      "subtitle": "490.408.397-00",
+      "icon": "fas fa-id-card",
+      "status": {
+        "label": "Situação cadastral",
+        "value": "REGULAR",
+        "tone": "success"
+      },
+      "details": [
+        {
+          "label": "Nascimento",
+          "value": "05/11/1933"
+        },
+        {
+          "label": "Mãe",
+          "value": "FRANCISCA DE JESUS"
+        },
+        {
+          "label": "Score CSB",
+          "value": "403 (MEDIO)"
+        }
+      ]
+    },
+    "data": {
+      "status": 200,
+      "foto": {
+        "foto": null,
+        "assinatura": null,
+        "caracteristicas": []
+      },
+      "DadosBasicos": {
+        "nome": "ANA ROSA FLORENCO",
+        "cpf": "49040839700",
+        "cns": "709803053059291",
+        "dataNascimento": "05/11/1933",
+        "sexo": "F - FEMININO",
+        "cor": "02",
+        "nomeMae": "FRANCISCA DE JESUS",
+        "nomePai": "EUCLIDES ROSA",
+        "municipioNascimento": "330300",
+        "escolaridade": "Sem informação.",
+        "estadoCivil": "",
+        "nacionalidade": "BRASILEIRA",
+        "conjuge": [],
+        "obito": {
+          "obito": "NÃO",
+          "dataObito": "Não consta."
+        },
+        "situacaoCadastral": {
+          "codigoSituacaoCadastral": "2",
+          "descricaoSituacaoCadastral": "REGULAR",
+          "dataSituacaoCadastral": "2019-12-23 00:00:00"
+        }
+      },
+      "DadosEconomicos": {
+        "renda": "",
+        "poderAquisitivo": {
+          "codigoPoderAquisitivo": 0,
+          "poderAquisitivoDescricao": "Sem descrição.",
+          "rendaPoderAquisitivo": 0,
+          "codigoFaixaRenda": "",
+          "faixaPoderAquisitivo": "Sem descrição."
+        },
+        "score": {
+          "scoreCSB": "403",
+          "scoreCSBFaixaRisco": "MEDIO",
+          "scoreCSBA": "590",
+          "scoreCSBAFaixaRisco": "BAIXO"
+        },
+        "serasaMosaic": {
+          "codigoMosaic": "H29",
+          "descricaoMosaic": "Comunidades do litoral",
+          "classeMosaic": "Massa Trabalhadora Urbana",
+          "codigoMosaicNovo": "F20",
+          "descricaoMosaicNovo": "Jovens idosos urbanos e dinâmicos",
+          "classeMosaicNovo": "Envelhecendo no Século XXI",
+          "codigoMosaicSecundario": "F21",
+          "descricaoMosaicSecundario": "Idosos remediados do interior",
+          "classeMosaicSecundario": "Envelhecendo no Século XXI",
+          "observação": "Para mais assertividade, levar em consideração o mosaic novo."
+        }
+      },
+      "profissao": {
+        "cbo": "",
+        "cboDescricao": "Sem descrição.",
+        "pis": 0
+      },
+      "empregos": [],
+      "empresas": [
+        {
+          "cnpj": "24388857000199",
+          "tipoRelacao": "QSA",
+          "relacao": "PRESIDENTE",
+          "admissao": "08/03/2016",
+          "demissao": "31/12/9999"
+        },
+        {
+          "cnpj": "24388857000199",
+          "tipoRelacao": "REPRESENTANTELEGAL",
+          "relacao": "",
+          "admissao": "21/01/2019",
+          "demissao": "31/12/9999"
+        }
+      ],
+      "registroGeral": null,
+      "tituloEleitor": {
+        "tituloEleitorNumero": 0,
+        "zonaTitulo": 0,
+        "secaoTitulo": 0
+      },
+      "enderecos": [
+        {
+          "tipoLogradouro": "",
+          "logradouro": "JANDIRA ALVIM BRAGA",
+          "logradouroNumero": "539",
+          "complemento": "",
+          "bairro": "CEHAB",
+          "cidade": "MIRACEMA",
+          "uf": "RJ",
+          "cep": "28460000"
+        }
+      ],
+      "telefones": [
+        {
+          "telefone": "22988391500",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988426686",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988315048",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988028745",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22992926457",
+          "status": "NO",
+          "tipo": "NO",
+          "operadora": "CLARO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22998913653",
+          "status": "BARRADO",
+          "tipo": "MOVEL PREPAGO",
+          "operadora": "VIVO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22997919670",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "21997466360",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22999172444",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        }
+      ],
+      "emails": [],
+      "parentes": [
+        {
+          "nomeParente": "GILCE HELENA FLORENCO DE OLIVEIRA",
+          "cpfParente": "87577020710",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "ADRIANA FLORENCO DA SILVA",
+          "cpfParente": "13284020705",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "SEBASTIAO AUGUSTO FLORENCO",
+          "cpfParente": "00660721740",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "FRANCISCA MARGARIDA FLORENCO DOS SANTOS",
+          "cpfParente": "00318948796",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "KAYO FABIO FLORENCO DOS SANOS",
+          "cpfParente": "13145332740",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "ARIANA FLORENCO DA SILVA",
+          "cpfParente": "12684467773",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "FRANCISCA DE JESUS",
+          "cpfParente": "",
+          "grauParentesco": "MAE"
+        },
+        {
+          "nomeParente": "JOAO BATISTA FLORENCO",
+          "cpfParente": "80041914791",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "EDMAR FLORENCO",
+          "cpfParente": "67553192791",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "ALEXANDRA FLORENCO DA SILVA FERRAZ",
+          "cpfParente": "11467946737",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "GIRLENE FLORENCO DE OLIVEIRA",
+          "cpfParente": "10202084736",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "KESLEY FELIPE FLORENCO DOS SANTOS",
+          "cpfParente": "01241032270",
+          "grauParentesco": "NETA(O)"
+        }
+      ],
+      "DadosImposto": [
+        {
+          "cpf": "49040839700",
+          "banco": "",
+          "agencia": "0000",
+          "lote": "0",
+          "ano": "2017",
+          "dataLote": "",
+          "status": "SUA DECLARACAO NAO CONSTA NA BASE DE DADOS DA RECEITA FEDERAL"
+        }
+      ],
+      "beneficios": [
+        {
+          "tipo": "auxilioEmergencial",
+          "beneficio": "AUXILIO EMERGENCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bolsaFamilia",
+          "beneficio": "BOLSA FAMILIA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bpc",
+          "beneficio": "BENEFICIO PRESTACAO CONTINUADA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "inss",
+          "beneficio": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        }
+      ],
+      "listaDocumentos": {
+        "CNS": null,
+        "outros": null
+      },
+      "imunoBiologicos": [
+        {
+          "VacinaNumDose": "2",
+          "PacienteEnderecoCep": "28460",
+          "PacienteRacaCorValor": "PRETA",
+          "VacinaFabricanteReferencia": "Organization/33781055000135",
+          "DataImportacaoRnds": "2021-06-10T13:56:45.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "49040839700",
+          "Timestamp": "2022-02-05T02:43:02.947Z",
+          "VacinaProfissionalAplicador": "Practitioner/700907965391798",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "2",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 ASTRAZENECA/FIOCRUZ - COVISHIELD",
+          "EstalecimentoNoFantasia": "USF MARIA DA GLORIA M PADILHA",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE MIRACEMA",
+          "PacienteNomeMae": "FRANCISCA DE JESUS",
+          "PacienteEnumSexoBiologico": "F",
+          "Status": "final",
+          "VacinaDataAplicacao": "2021-06-02T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Pessoas de 80 anos ou mais",
+          "SistemaOrigem": "Novo PNI",
+          "EstabelecimentoMunicipioNome": "MIRACEMA",
+          "VacinaCategoriaNome": "Faixa Etária",
+          "EstabelecimentoValor": "3282449",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "85",
+          "VacinaFabricanteNome": "ASTRAZENECA/FIOCRUZ",
+          "PacienteCns": "709803053059291",
+          "VacinaProfissionalAplicadorNome": "THAYS TOSTES MARQUES",
+          "EstabelecimentoUf": "RJ",
+          "PacienteEnderecoNmMunicipio": "MIRACEMA",
+          "EstabelecimentoMunicipioCodigo": "330300",
+          "VacinaCategoriaCodigo": "2",
+          "PacienteEnderecoBairro": "VIRADOURO",
+          "PacienteNome": "ANA ROSA FLORENCO",
+          "PacienteEnderecoUf": "RJ",
+          "PacienteEnderecoCoIbgeMunicipio": "330300",
+          "VacinaGrupoAtendimentoCodigo": "205",
+          "PacienteDataNascimento": "1933-11-05",
+          "VacinaDescricaoDose": "2ª Dose",
+          "VacinaLote": "214VCD104Z"
+        },
+        {
+          "VacinaNumDose": "38",
+          "PacienteEnderecoCep": "28460",
+          "PacienteRacaCorValor": "PRETA",
+          "VacinaFabricanteReferencia": "Organization/30587",
+          "DataImportacaoRnds": "2022-07-14T12:32:10.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "49040839700",
+          "Timestamp": "2022-07-15T09:20:16.036Z",
+          "VacinaProfissionalAplicador": "Practitioner/700907965391798",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "2",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 JANSSEN - Ad26.COV2.S",
+          "EstalecimentoNoFantasia": "USF MARIA DA GLORIA M PADILHA",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE MIRACEMA",
+          "PacienteNomeMae": "FRANCISCA DE JESUS",
+          "PacienteEnumSexoBiologico": "F",
+          "Status": "final",
+          "VacinaDataAplicacao": "2022-04-25T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Pessoas de 80 anos ou mais",
+          "SistemaOrigem": "Novo PNI",
+          "EstabelecimentoMunicipioNome": "MIRACEMA",
+          "VacinaCategoriaNome": "Faixa Etária",
+          "EstabelecimentoValor": "3282449",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "88",
+          "VacinaFabricanteNome": "JANSSEN",
+          "PacienteCns": "709803053059291",
+          "VacinaProfissionalAplicadorNome": "THAYS TOSTES MARQUES",
+          "EstabelecimentoUf": "RJ",
+          "PacienteEnderecoNmMunicipio": "MIRACEMA",
+          "EstabelecimentoMunicipioCodigo": "330300",
+          "VacinaCategoriaCodigo": "2",
+          "PacienteEnderecoBairro": "VIRADOURO",
+          "PacienteNome": "ANA ROSA FLORENCO",
+          "PacienteEnderecoUf": "RJ",
+          "PacienteEnderecoCoIbgeMunicipio": "330300",
+          "VacinaGrupoAtendimentoCodigo": "205",
+          "PacienteDataNascimento": "1933-11-05",
+          "VacinaDescricaoDose": "Reforço",
+          "VacinaLote": "203G21A"
+        }
+      ],
+      "pep": [],
+      "vizinhos": [
+        {
+          "nome": "BARBARA DA SILVA",
+          "cpf": "09897861700",
+          "dataNascimento": "16/10/1979",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DAS GRACAS DA SILVA"
+        },
+        {
+          "nome": "WANDA MARIA DE AGUIAR GATTO",
+          "cpf": "01745776729",
+          "dataNascimento": "27/04/1939",
+          "idade": 86,
+          "sexo": "F - FEMININO",
+          "nomeMae": "IRENE MARIA DE AGUIAR"
+        },
+        {
+          "nome": "MARCOS FELIPE DO NASCIMENTO GONCALVES",
+          "cpf": "10400556723",
+          "dataNascimento": "05/04/1989",
+          "idade": 36,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA C P NASCIMENTO GONCALVES"
+        },
+        {
+          "nome": "ANDREZA MARTINS DE OLIVEIRA",
+          "cpf": "08844746743",
+          "dataNascimento": "19/02/1976",
+          "idade": 49,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DAS GRACAS MARTINS DE OLIVEIRA"
+        },
+        {
+          "nome": "PEDRO PEREIRA JUNIOR",
+          "cpf": "09321084746",
+          "dataNascimento": "16/05/1977",
+          "idade": 48,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "VERA LUCIA OLIVEIRA PEREIRA"
+        },
+        {
+          "nome": "IVONEY LARANJA FERREIRA",
+          "cpf": "01773190709",
+          "dataNascimento": "05/03/1971",
+          "idade": 54,
+          "sexo": "F - FEMININO",
+          "nomeMae": "VANDA LARANJA FERREIRA"
+        },
+        {
+          "nome": "ELISANGELA SIMPLICIO DA SILVA DE SOUZA",
+          "cpf": "11041316763",
+          "dataNascimento": "08/10/1979",
+          "idade": 46,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA AUXILIADORA SIMPLICIO DA SILVA"
+        },
+        {
+          "nome": "BRIGIDA ALVES MOREIRA JUSTO",
+          "cpf": "10041896726",
+          "dataNascimento": "26/02/1961",
+          "idade": 64,
+          "sexo": "F - FEMININO",
+          "nomeMae": "IOLANDA DA SILVA MOREIRA"
+        },
+        {
+          "nome": "DIONISIA ANA DE SOUZA",
+          "cpf": "02040562761",
+          "dataNascimento": "21/07/1944",
+          "idade": 81,
+          "sexo": "F - FEMININO",
+          "nomeMae": "ANA FRANCISCA DE SANUEL"
+        },
+        {
+          "nome": "ROSALINA APARECIDA SAMUEL DA SILVA",
+          "cpf": "03872979604",
+          "dataNascimento": "29/07/1958",
+          "idade": 67,
+          "sexo": "F - FEMININO",
+          "nomeMae": "JOVELINA RODRIGUES"
+        },
+        {
+          "nome": "CARLOS AUGUSTO GONCALVES ARANTES",
+          "cpf": "00716093774",
+          "dataNascimento": "08/11/1967",
+          "idade": 57,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA GLORIA GONCALVES ARANTES"
+        },
+        {
+          "nome": "SEBASTIANA DA COSTA RODRIGUES",
+          "cpf": "10192755706",
+          "dataNascimento": "24/07/1970",
+          "idade": 55,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MADALENA MARIA DA COSTA"
+        },
+        {
+          "nome": "ANTONIO DE PADUA COUTO CAMPOS",
+          "cpf": "91760690791",
+          "dataNascimento": "13/06/1967",
+          "idade": 58,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "AUREA COUTO CAMPOS"
+        },
+        {
+          "nome": "MARCIONI DE ALVIM LETIERI",
+          "cpf": "57000352787",
+          "dataNascimento": "18/07/1958",
+          "idade": 67,
+          "sexo": "N/I",
+          "nomeMae": "MARIA APPARECIDA ALVIM LETIERI"
+        },
+        {
+          "nome": "MARIA DE FATIMA GONCALVES",
+          "cpf": "61648299768",
+          "dataNascimento": "16/02/1956",
+          "idade": 69,
+          "sexo": "F - FEMININO",
+          "nomeMae": "CONCEICAO CLARA DA SILVA"
+        },
+        {
+          "nome": "ALDA MARIA TOSTES BRAGA",
+          "cpf": "01077134703",
+          "dataNascimento": "18/09/1971",
+          "idade": 54,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DA GRACA TOSTES BRAGA"
+        },
+        {
+          "nome": "ELAINE CRISTINA DE SOUZA",
+          "cpf": "09217503746",
+          "dataNascimento": "28/04/1980",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "DIONIZIA ANA DE SOUZA"
+        },
+        {
+          "nome": "MARIO LUIS FERNANDES DA SILVA",
+          "cpf": "04193009700",
+          "dataNascimento": "22/12/1970",
+          "idade": 54,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA FERNANDES DA SILVA"
+        },
+        {
+          "nome": "JARANEY CAMACHO PEREIRA",
+          "cpf": "68069006749",
+          "dataNascimento": "29/04/1962",
+          "idade": 63,
+          "sexo": "N/I",
+          "nomeMae": "JURACY PAVAN CAMACHO"
+        },
+        {
+          "nome": "MARCIA VENANCIO DA GAMA BOCAFOLI",
+          "cpf": "09434246741",
+          "dataNascimento": "08/11/1982",
+          "idade": 42,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA C SANTOS VENANCIO GAMA"
+        }
+      ],
+      "internet": [],
+      "comprasId": [],
+      "perfilConsumo": {
+        "credito_pessoal_pre_aprovado": false,
+        "credito_imobiliario_pre_aprovado": false,
+        "financiamento_de_veiculo_pre_aprovado": false,
+        "classe_media": false,
+        "debito_autmatico": false,
+        "possui_luxo": false,
+        "possui_investimentos": false,
+        "possui_cartao_de_credito": false,
+        "possui_multiplos_cartoes": false,
+        "possui_conta_alto_padrao": false,
+        "possui_cartao_black": false,
+        "possui_cartao_prime": false,
+        "possui_celular_pre_pago": true,
+        "possui_celular_pos_pago": false,
+        "possui_milhas_acumuladas": false,
+        "possui_casa_propria": false,
+        "possui_descontos": false,
+        "possui_contas_correntes": false,
+        "possui_seguro_automotivo": false,
+        "possui_previdencia_privada": false,
+        "possui_internet_banking": false,
+        "possui_token_instalado": false,
+        "realizou_viagens": false,
+        "credito_pessoal": "19% de probabilidade positiva.",
+        "financiamento_veiculo": "7% de probabilidade positiva.",
+        "compra_internet": "21% de probabilidade positiva.",
+        "multiplos_cartoes": "31% de probabilidade positiva.",
+        "cartao_prime": "26% de probabilidade positiva.",
+        "tv_cabo": "16% de probabilidade positiva.",
+        "banda_larga": "17% de probabilidade positiva.",
+        "casa_propria": "21% de probabilidade positiva.",
+        "celular_pre_pago": "53% de probabilidade positiva.",
+        "celular_pos_pago": "44% de probabilidade positiva.",
+        "credito_mobiliario": "19% de probabilidade positiva.",
+        "seguro_automotivo": "24% de probabilidade positiva.",
+        "seguro_saude": "21% de probabilidade positiva.",
+        "seguro_vida": "18% de probabilidade positiva.",
+        "seguro_residencial": "35% de probabilidade positiva.",
+        "investimentos": "28% de probabilidade positiva.",
+        "consignado": "64% de probabilidade positiva.",
+        "previdencia_privada": "34% de probabilidade positiva.",
+        "resgate_milhas": "11% de probabilidade positiva.",
+        "cacador_descontos": "12% de probabilidade positiva.",
+        "fitness": "18% de probabilidade positiva.",
+        "turismo": "6% de probabilidade positiva.",
+        "luxo": false,
+        "cinefilo": "24% de probabilidade positiva.",
+        "transporte_publico": "18% de probabilidade positiva.",
+        "jogos_online": "18% de probabilidade positiva.",
+        "video_game": "24% de probabilidade positiva.",
+        "early_adopters": "17% de probabilidade positiva."
+      },
+      "servidor_siape": {
+        "ID_Servidor": "",
+        "Registros_Servidor": [],
+        "Remuneracoes_Servidor": [],
+        "Afastamentos_Servidor": [],
+        "Observacoes_Servidor": []
+      },
+      "flags": {
+        "__pessoa_exposta_politicamente__": false,
+        "__beneficiario_auxilios__": false,
+        "__servidor_publico_siape__": ""
+      },
+      "debug_info": []
+    }
+  },
+  {
+    "id": "e909983eb784496fa28d64d7208fc1ac",
+    "type": "cpf",
+    "query": "49040839700",
+    "masked_query": "490.408.397-00",
+    "user": "admin",
+    "timestamp": "2025-10-07T20:01:55.946760",
+    "summary": {
+      "title": "ANA ROSA FLORENCO",
+      "subtitle": "490.408.397-00",
+      "icon": "fas fa-id-card",
+      "status": {
+        "label": "Situação cadastral",
+        "value": "REGULAR",
+        "tone": "success"
+      },
+      "details": [
+        {
+          "label": "Nascimento",
+          "value": "05/11/1933"
+        },
+        {
+          "label": "Mãe",
+          "value": "FRANCISCA DE JESUS"
+        },
+        {
+          "label": "Score CSB",
+          "value": "403 (MEDIO)"
+        }
+      ]
+    },
+    "data": {
+      "status": 200,
+      "foto": {
+        "foto": null,
+        "assinatura": null,
+        "caracteristicas": []
+      },
+      "DadosBasicos": {
+        "nome": "ANA ROSA FLORENCO",
+        "cpf": "49040839700",
+        "cns": "160978271220006",
+        "dataNascimento": "05/11/1933",
+        "sexo": "F - FEMININO",
+        "cor": "PRETA",
+        "nomeMae": "FRANCISCA DE JESUS",
+        "nomePai": "EUCLIDES ROSA",
+        "municipioNascimento": "MIRACEMA",
+        "escolaridade": "Sem informação.",
+        "estadoCivil": "",
+        "nacionalidade": "BRASILEIRA",
+        "conjuge": [],
+        "obito": {
+          "obito": "NÃO",
+          "dataObito": "Não consta."
+        },
+        "situacaoCadastral": {
+          "codigoSituacaoCadastral": "2",
+          "descricaoSituacaoCadastral": "REGULAR",
+          "dataSituacaoCadastral": "2019-12-23 00:00:00"
+        }
+      },
+      "DadosEconomicos": {
+        "renda": "",
+        "poderAquisitivo": {
+          "codigoPoderAquisitivo": 0,
+          "poderAquisitivoDescricao": "Sem descrição.",
+          "rendaPoderAquisitivo": 0,
+          "codigoFaixaRenda": "",
+          "faixaPoderAquisitivo": "Sem descrição."
+        },
+        "score": {
+          "scoreCSB": "403",
+          "scoreCSBFaixaRisco": "MEDIO",
+          "scoreCSBA": "590",
+          "scoreCSBAFaixaRisco": "BAIXO"
+        },
+        "serasaMosaic": {
+          "codigoMosaic": "H29",
+          "descricaoMosaic": "Comunidades do litoral",
+          "classeMosaic": "Massa Trabalhadora Urbana",
+          "codigoMosaicNovo": "F20",
+          "descricaoMosaicNovo": "Jovens idosos urbanos e dinâmicos",
+          "classeMosaicNovo": "Envelhecendo no Século XXI",
+          "codigoMosaicSecundario": "F21",
+          "descricaoMosaicSecundario": "Idosos remediados do interior",
+          "classeMosaicSecundario": "Envelhecendo no Século XXI",
+          "observação": "Para mais assertividade, levar em consideração o mosaic novo."
+        }
+      },
+      "profissao": {
+        "cbo": "",
+        "cboDescricao": "Sem descrição.",
+        "pis": 0
+      },
+      "empregos": [],
+      "empresas": [
+        {
+          "cnpj": "24388857000199",
+          "tipoRelacao": "QSA",
+          "relacao": "PRESIDENTE",
+          "admissao": "08/03/2016",
+          "demissao": "31/12/9999"
+        },
+        {
+          "cnpj": "24388857000199",
+          "tipoRelacao": "REPRESENTANTELEGAL",
+          "relacao": "",
+          "admissao": "21/01/2019",
+          "demissao": "31/12/9999"
+        }
+      ],
+      "registroGeral": {
+        "rgNumero": "57865768",
+        "orgaoEmissor": "OUTROS EMISSORES",
+        "ufEmissao": "RJ",
+        "dataEmissao": "1980-07-30"
+      },
+      "tituloEleitor": {
+        "tituloEleitorNumero": 0,
+        "zonaTitulo": 0,
+        "secaoTitulo": 0
+      },
+      "enderecos": [
+        {
+          "tipoLogradouro": "",
+          "logradouro": "JANDIRA ALVIM BRAGA",
+          "logradouroNumero": "539",
+          "complemento": "",
+          "bairro": "CEHAB",
+          "cidade": "MIRACEMA",
+          "uf": "RJ",
+          "cep": "28460000"
+        }
+      ],
+      "telefones": [
+        {
+          "telefone": "22988391500",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988426686",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988315048",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22988028745",
+          "status": "Não informado",
+          "tipo": "TELEFONE MÓVEL",
+          "operadora": "Não informado",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22992926457",
+          "status": "NO",
+          "tipo": "NO",
+          "operadora": "CLARO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22998913653",
+          "status": "BARRADO",
+          "tipo": "MOVEL PREPAGO",
+          "operadora": "VIVO",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22997919670",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "21997466360",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        },
+        {
+          "telefone": "22999172444",
+          "status": "Não informado",
+          "tipo": "Não informado",
+          "operadora": "TELEFONIA",
+          "whatsapp": null
+        }
+      ],
+      "emails": [],
+      "parentes": [
+        {
+          "nomeParente": "GILCE HELENA FLORENCO DE OLIVEIRA",
+          "cpfParente": "87577020710",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "ADRIANA FLORENCO DA SILVA",
+          "cpfParente": "13284020705",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "SEBASTIAO AUGUSTO FLORENCO",
+          "cpfParente": "00660721740",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "FRANCISCA MARGARIDA FLORENCO DOS SANTOS",
+          "cpfParente": "00318948796",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "KAYO FABIO FLORENCO DOS SANOS",
+          "cpfParente": "13145332740",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "ARIANA FLORENCO DA SILVA",
+          "cpfParente": "12684467773",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "FRANCISCA DE JESUS",
+          "cpfParente": "",
+          "grauParentesco": "MAE"
+        },
+        {
+          "nomeParente": "JOAO BATISTA FLORENCO",
+          "cpfParente": "80041914791",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "EDMAR FLORENCO",
+          "cpfParente": "67553192791",
+          "grauParentesco": "FILHA(O)"
+        },
+        {
+          "nomeParente": "ALEXANDRA FLORENCO DA SILVA FERRAZ",
+          "cpfParente": "11467946737",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "GIRLENE FLORENCO DE OLIVEIRA",
+          "cpfParente": "10202084736",
+          "grauParentesco": "NETA(O)"
+        },
+        {
+          "nomeParente": "KESLEY FELIPE FLORENCO DOS SANTOS",
+          "cpfParente": "01241032270",
+          "grauParentesco": "NETA(O)"
+        }
+      ],
+      "DadosImposto": [
+        {
+          "cpf": "49040839700",
+          "banco": "",
+          "agencia": "0000",
+          "lote": "0",
+          "ano": "2017",
+          "dataLote": "",
+          "status": "SUA DECLARACAO NAO CONSTA NA BASE DE DADOS DA RECEITA FEDERAL"
+        }
+      ],
+      "beneficios": [
+        {
+          "tipo": "auxilioEmergencial",
+          "beneficio": "AUXILIO EMERGENCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bolsaFamilia",
+          "beneficio": "BOLSA FAMILIA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "bpc",
+          "beneficio": "BENEFICIO PRESTACAO CONTINUADA",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        },
+        {
+          "tipo": "inss",
+          "beneficio": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+          "totalParcelasRecebidas": 0,
+          "totalRecebido": "R$ 0",
+          "parcelasRecebidas": []
+        }
+      ],
+      "listaDocumentos": {
+        "CNS": [
+          {
+            "numeroCNS": "160978271220006",
+            "dataAtribuicao": "2006-09-02T01:45:54-03:00",
+            "tipoCartao": "P",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          },
+          {
+            "numeroCNS": "709803053059291",
+            "dataAtribuicao": "2012-10-17T01:11:16-03:00",
+            "tipoCartao": "D",
+            "manual": "false",
+            "justificativaManual": {
+              "xmlns:cns": "http://servicos.saude.gov.br/schema/cadsus/v5r0/cns"
+            }
+          }
+        ],
+        "outros": {
+          "Identidade": {
+            "xmlns:doc": "http://servicos.saude.gov.br/schema/corporativo/documento/v1r2/documentos",
+            "identificador": "00000000000038903038",
+            "numeroIdentidade": "57865768",
+            "dataExpedicao": "1980-07-30",
+            "OrgaoEmissor": {
+              "xmlns:iden": "http://servicos.saude.gov.br/schema/corporativo/documento/v1r1/identidade",
+              "codigoOrgaoEmissor": "81",
+              "nomeOrgaoEmissor": "OUTROS EMISSORES",
+              "siglaOrgaoEmissor": "OUT"
+            },
+            "siglaUF": "RJ"
+          }
+        }
+      },
+      "imunoBiologicos": [
+        {
+          "VacinaNumDose": "2",
+          "PacienteEnderecoCep": "28460",
+          "PacienteRacaCorValor": "PRETA",
+          "VacinaFabricanteReferencia": "Organization/33781055000135",
+          "DataImportacaoRnds": "2021-06-10T13:56:45.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "49040839700",
+          "Timestamp": "2022-02-05T02:43:02.947Z",
+          "VacinaProfissionalAplicador": "Practitioner/700907965391798",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "2",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 ASTRAZENECA/FIOCRUZ - COVISHIELD",
+          "EstalecimentoNoFantasia": "USF MARIA DA GLORIA M PADILHA",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE MIRACEMA",
+          "PacienteNomeMae": "FRANCISCA DE JESUS",
+          "PacienteEnumSexoBiologico": "F",
+          "Status": "final",
+          "VacinaDataAplicacao": "2021-06-02T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Pessoas de 80 anos ou mais",
+          "SistemaOrigem": "Novo PNI",
+          "EstabelecimentoMunicipioNome": "MIRACEMA",
+          "VacinaCategoriaNome": "Faixa Etária",
+          "EstabelecimentoValor": "3282449",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "85",
+          "VacinaFabricanteNome": "ASTRAZENECA/FIOCRUZ",
+          "PacienteCns": "709803053059291",
+          "VacinaProfissionalAplicadorNome": "THAYS TOSTES MARQUES",
+          "EstabelecimentoUf": "RJ",
+          "PacienteEnderecoNmMunicipio": "MIRACEMA",
+          "EstabelecimentoMunicipioCodigo": "330300",
+          "VacinaCategoriaCodigo": "2",
+          "PacienteEnderecoBairro": "VIRADOURO",
+          "PacienteNome": "ANA ROSA FLORENCO",
+          "PacienteEnderecoUf": "RJ",
+          "PacienteEnderecoCoIbgeMunicipio": "330300",
+          "VacinaGrupoAtendimentoCodigo": "205",
+          "PacienteDataNascimento": "1933-11-05",
+          "VacinaDescricaoDose": "2ª Dose",
+          "VacinaLote": "214VCD104Z"
+        },
+        {
+          "VacinaNumDose": "38",
+          "PacienteEnderecoCep": "28460",
+          "PacienteRacaCorValor": "PRETA",
+          "VacinaFabricanteReferencia": "Organization/30587",
+          "DataImportacaoRnds": "2022-07-14T12:32:10.000Z",
+          "PacienteNacionalidadeEnumNacionalidade": "B",
+          "PacienteCpf": "49040839700",
+          "Timestamp": "2022-07-15T09:20:16.036Z",
+          "VacinaProfissionalAplicador": "Practitioner/700907965391798",
+          "PacienteEmail": null,
+          "PacienteRacaCorCodigo": "2",
+          "DtDeleted": null,
+          "PacienteEnderecoCoPais": "10",
+          "VacinaNome": "COVID-19 JANSSEN - Ad26.COV2.S",
+          "EstalecimentoNoFantasia": "USF MARIA DA GLORIA M PADILHA",
+          "EstabelecimentoRazaoSocial": "MUNICIPIO DE MIRACEMA",
+          "PacienteNomeMae": "FRANCISCA DE JESUS",
+          "PacienteEnumSexoBiologico": "F",
+          "Status": "final",
+          "VacinaDataAplicacao": "2022-04-25T00:00:00.000Z",
+          "VacinaGrupoAtendimentoNome": "Pessoas de 80 anos ou mais",
+          "SistemaOrigem": "Novo PNI",
+          "EstabelecimentoMunicipioNome": "MIRACEMA",
+          "VacinaCategoriaNome": "Faixa Etária",
+          "EstabelecimentoValor": "3282449",
+          "PacienteEnderecoNmPais": "BRASIL",
+          "VacinaCodigo": "88",
+          "VacinaFabricanteNome": "JANSSEN",
+          "PacienteCns": "709803053059291",
+          "VacinaProfissionalAplicadorNome": "THAYS TOSTES MARQUES",
+          "EstabelecimentoUf": "RJ",
+          "PacienteEnderecoNmMunicipio": "MIRACEMA",
+          "EstabelecimentoMunicipioCodigo": "330300",
+          "VacinaCategoriaCodigo": "2",
+          "PacienteEnderecoBairro": "VIRADOURO",
+          "PacienteNome": "ANA ROSA FLORENCO",
+          "PacienteEnderecoUf": "RJ",
+          "PacienteEnderecoCoIbgeMunicipio": "330300",
+          "VacinaGrupoAtendimentoCodigo": "205",
+          "PacienteDataNascimento": "1933-11-05",
+          "VacinaDescricaoDose": "Reforço",
+          "VacinaLote": "203G21A"
+        }
+      ],
+      "pep": [],
+      "vizinhos": [
+        {
+          "nome": "BARBARA DA SILVA",
+          "cpf": "09897861700",
+          "dataNascimento": "16/10/1979",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DAS GRACAS DA SILVA"
+        },
+        {
+          "nome": "WANDA MARIA DE AGUIAR GATTO",
+          "cpf": "01745776729",
+          "dataNascimento": "27/04/1939",
+          "idade": 86,
+          "sexo": "F - FEMININO",
+          "nomeMae": "IRENE MARIA DE AGUIAR"
+        },
+        {
+          "nome": "MARCOS FELIPE DO NASCIMENTO GONCALVES",
+          "cpf": "10400556723",
+          "dataNascimento": "05/04/1989",
+          "idade": 36,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA C P NASCIMENTO GONCALVES"
+        },
+        {
+          "nome": "ANDREZA MARTINS DE OLIVEIRA",
+          "cpf": "08844746743",
+          "dataNascimento": "19/02/1976",
+          "idade": 49,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DAS GRACAS MARTINS DE OLIVEIRA"
+        },
+        {
+          "nome": "PEDRO PEREIRA JUNIOR",
+          "cpf": "09321084746",
+          "dataNascimento": "16/05/1977",
+          "idade": 48,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "VERA LUCIA OLIVEIRA PEREIRA"
+        },
+        {
+          "nome": "IVONEY LARANJA FERREIRA",
+          "cpf": "01773190709",
+          "dataNascimento": "05/03/1971",
+          "idade": 54,
+          "sexo": "F - FEMININO",
+          "nomeMae": "VANDA LARANJA FERREIRA"
+        },
+        {
+          "nome": "ELISANGELA SIMPLICIO DA SILVA DE SOUZA",
+          "cpf": "11041316763",
+          "dataNascimento": "08/10/1979",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA AUXILIADORA SIMPLICIO DA SILVA"
+        },
+        {
+          "nome": "BRIGIDA ALVES MOREIRA JUSTO",
+          "cpf": "10041896726",
+          "dataNascimento": "26/02/1961",
+          "idade": 64,
+          "sexo": "F - FEMININO",
+          "nomeMae": "IOLANDA DA SILVA MOREIRA"
+        },
+        {
+          "nome": "DIONISIA ANA DE SOUZA",
+          "cpf": "02040562761",
+          "dataNascimento": "21/07/1944",
+          "idade": 81,
+          "sexo": "F - FEMININO",
+          "nomeMae": "ANA FRANCISCA DE SANUEL"
+        },
+        {
+          "nome": "ROSALINA APARECIDA SAMUEL DA SILVA",
+          "cpf": "03872979604",
+          "dataNascimento": "29/07/1958",
+          "idade": 67,
+          "sexo": "F - FEMININO",
+          "nomeMae": "JOVELINA RODRIGUES"
+        },
+        {
+          "nome": "CARLOS AUGUSTO GONCALVES ARANTES",
+          "cpf": "00716093774",
+          "dataNascimento": "08/11/1967",
+          "idade": 57,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA GLORIA GONCALVES ARANTES"
+        },
+        {
+          "nome": "SEBASTIANA DA COSTA RODRIGUES",
+          "cpf": "10192755706",
+          "dataNascimento": "24/07/1970",
+          "idade": 55,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MADALENA MARIA DA COSTA"
+        },
+        {
+          "nome": "ANTONIO DE PADUA COUTO CAMPOS",
+          "cpf": "91760690791",
+          "dataNascimento": "13/06/1967",
+          "idade": 58,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "AUREA COUTO CAMPOS"
+        },
+        {
+          "nome": "MARCIONI DE ALVIM LETIERI",
+          "cpf": "57000352787",
+          "dataNascimento": "18/07/1958",
+          "idade": 67,
+          "sexo": "N/I",
+          "nomeMae": "MARIA APPARECIDA ALVIM LETIERI"
+        },
+        {
+          "nome": "MARIA DE FATIMA GONCALVES",
+          "cpf": "61648299768",
+          "dataNascimento": "16/02/1956",
+          "idade": 69,
+          "sexo": "F - FEMININO",
+          "nomeMae": "CONCEICAO CLARA DA SILVA"
+        },
+        {
+          "nome": "ALDA MARIA TOSTES BRAGA",
+          "cpf": "01077134703",
+          "dataNascimento": "18/09/1971",
+          "idade": 54,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA DA GRACA TOSTES BRAGA"
+        },
+        {
+          "nome": "ELAINE CRISTINA DE SOUZA",
+          "cpf": "09217503746",
+          "dataNascimento": "28/04/1980",
+          "idade": 45,
+          "sexo": "F - FEMININO",
+          "nomeMae": "DIONIZIA ANA DE SOUZA"
+        },
+        {
+          "nome": "MARIO LUIS FERNANDES DA SILVA",
+          "cpf": "04193009700",
+          "dataNascimento": "22/12/1970",
+          "idade": 54,
+          "sexo": "M - MASCULINO",
+          "nomeMae": "MARIA FERNANDES DA SILVA"
+        },
+        {
+          "nome": "JARANEY CAMACHO PEREIRA",
+          "cpf": "68069006749",
+          "dataNascimento": "29/04/1962",
+          "idade": 63,
+          "sexo": "N/I",
+          "nomeMae": "JURACY PAVAN CAMACHO"
+        },
+        {
+          "nome": "MARCIA VENANCIO DA GAMA BOCAFOLI",
+          "cpf": "09434246741",
+          "dataNascimento": "08/11/1982",
+          "idade": 42,
+          "sexo": "F - FEMININO",
+          "nomeMae": "MARIA C SANTOS VENANCIO GAMA"
+        }
+      ],
+      "internet": [],
+      "comprasId": [],
+      "perfilConsumo": {
+        "credito_pessoal_pre_aprovado": false,
+        "credito_imobiliario_pre_aprovado": false,
+        "financiamento_de_veiculo_pre_aprovado": false,
+        "classe_media": false,
+        "debito_autmatico": false,
+        "possui_luxo": false,
+        "possui_investimentos": false,
+        "possui_cartao_de_credito": false,
+        "possui_multiplos_cartoes": false,
+        "possui_conta_alto_padrao": false,
+        "possui_cartao_black": false,
+        "possui_cartao_prime": false,
+        "possui_celular_pre_pago": true,
+        "possui_celular_pos_pago": false,
+        "possui_milhas_acumuladas": false,
+        "possui_casa_propria": false,
+        "possui_descontos": false,
+        "possui_contas_correntes": false,
+        "possui_seguro_automotivo": false,
+        "possui_previdencia_privada": false,
+        "possui_internet_banking": false,
+        "possui_token_instalado": false,
+        "realizou_viagens": false,
+        "credito_pessoal": "19% de probabilidade positiva.",
+        "financiamento_veiculo": "7% de probabilidade positiva.",
+        "compra_internet": "21% de probabilidade positiva.",
+        "multiplos_cartoes": "31% de probabilidade positiva.",
+        "cartao_prime": "26% de probabilidade positiva.",
+        "tv_cabo": "16% de probabilidade positiva.",
+        "banda_larga": "17% de probabilidade positiva.",
+        "casa_propria": "21% de probabilidade positiva.",
+        "celular_pre_pago": "53% de probabilidade positiva.",
+        "celular_pos_pago": "44% de probabilidade positiva.",
+        "credito_mobiliario": "19% de probabilidade positiva.",
+        "seguro_automotivo": "24% de probabilidade positiva.",
+        "seguro_saude": "21% de probabilidade positiva.",
+        "seguro_vida": "18% de probabilidade positiva.",
+        "seguro_residencial": "35% de probabilidade positiva.",
+        "investimentos": "28% de probabilidade positiva.",
+        "consignado": "64% de probabilidade positiva.",
+        "previdencia_privada": "34% de probabilidade positiva.",
+        "resgate_milhas": "11% de probabilidade positiva.",
+        "cacador_descontos": "12% de probabilidade positiva.",
+        "fitness": "18% de probabilidade positiva.",
+        "turismo": "6% de probabilidade positiva.",
+        "luxo": false,
+        "cinefilo": "24% de probabilidade positiva.",
+        "transporte_publico": "18% de probabilidade positiva.",
+        "jogos_online": "18% de probabilidade positiva.",
+        "video_game": "24% de probabilidade positiva.",
+        "early_adopters": "17% de probabilidade positiva."
+      },
+      "servidor_siape": {
+        "ID_Servidor": "",
+        "Registros_Servidor": [],
+        "Remuneracoes_Servidor": [],
+        "Afastamentos_Servidor": [],
+        "Observacoes_Servidor": []
+      },
+      "flags": {
+        "__pessoa_exposta_politicamente__": false,
+        "__beneficiario_auxilios__": false,
+        "__servidor_publico_siape__": ""
+      },
+      "debug_info": []
+    }
+  },
+  {
+    "id": "658d4c406020410eb88db9e14a347b3e",
+    "type": "telefone",
+    "query": "22988391500",
+    "masked_query": "(22) 98839-1500",
+    "user": "admin",
+    "timestamp": "2025-10-07T20:01:39.229931",
+    "summary": {
+      "title": "ANA ROSA FLORENCO",
+      "subtitle": "(22) 98839-1500",
+      "icon": "fas fa-phone",
+      "status": null,
+      "details": []
+    },
+    "data": {
+      "status": 200,
+      "total": 2,
+      "msg": [
+        {
+          "cpf_cnpj": "49040839700",
+          "nome": "ANA ROSA FLORENCO",
+          "endereco": []
+        },
+        {
+          "cpf_cnpj": "49040839700",
+          "nome": "ANA ROSA FLORENCO",
+          "endereco": []
+        }
+      ]
+    }
+  }
+]

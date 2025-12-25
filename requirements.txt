@@ -1,0 +1,12 @@
+# StormConsultas - Dependências
+# Versão 2.0.0
+
+# Framework UI
+PyQt6>=6.6.0
+
+# Requisições HTTP
+requests>=2.31.0
+
+# Opcional: Para exportação avançada (futuro)
+# openpyxl>=3.1.0
+# reportlab>=4.0.0
